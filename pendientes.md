@@ -51,6 +51,7 @@ Huecos heredados de la exportación del 25/10/2026 (`docs/exportacion-2026-10-25
   - `ciorba-pui-nominal`: receta nominal y fichas de apps rumanas (rango 33-51 kcal/100 g); gluten según el agriado (borș de trigo o limón).
   - `pan-centeno`: Ciqual 2013 vía web, marca no dicha.
   - `lote-curry-pavo-2026-11`: peso cocinado nominal (1062 g) y sin aceite; pavo supuesto en crudo y yogur supuesto Danone. `solomillo-pavo-crudo` y `solomillo-pavo-cocinado`: Ciqual vía web.
+  - Semana del 23 de noviembre (`lote-taperes-2026-11-23`, `lote-picada-vc-2026-11`, `lote-huevo-tortilla-2026-11`): picada de Carrefour con valores de FatSecret (falta etiqueta); `contramuslo-pollo-asado` supuesto sin piel; sin aceite; táperes como ración media.
   - Lotes nominales de 09/2026 que dependen de esto: lentejas, pollo al curry y ensalada de patata; y de 10/2026: lentejas, pollo al curry y chocolate casero.
 - [ ] **Entrecot** (`entrecot-vacuno`): valores estimados por Claude (200 kcal, 20 g de proteína y 13,5 g de grasa por 100 g en crudo) y peso supuesto de 300 g por pieza. Hay que contrastarlos con BEDCA o USDA.
 - [ ] **Días parciales** de la exportación (solo la comida 1): 15/09.
