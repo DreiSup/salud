@@ -20,7 +20,7 @@ COLUMNAS = ["id", "alimento", "alias", "nombre_en", "categoria", "estado", "raci
             "limite_alto", "fodmaps", "estado_pdf", "fuente", "notas", "actualizado"]
 ESTADOS = {"verde", "ambar", "rojo", "depende"}
 CATEGORIAS = {"fruta-verdura", "lacteos", "cereales-legumbres-frutos-secos", "endulzantes-salsas",
-              "proteinas-grasas-especias", "dulces-snacks", "bebidas", "platos-productos"}
+              "proteinas-grasas-especias", "dulces-snacks", "bebidas", "platos-productos", "suplementos"}
 FODMAPS = {"fructanos", "gos", "lactosa", "fructosa", "sorbitol", "manitol", "ninguno"}
 OBLIGATORIAS = ["id", "alimento", "categoria", "estado", "fuente", "actualizado"]
 

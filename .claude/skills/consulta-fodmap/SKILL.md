@@ -44,7 +44,7 @@ Contexto completo: `fodmap/README.md` (fases, reglas, señales de alarma). Inves
 | `alimento` | nombre en español |
 | `alias` | sinónimos separados por `;` |
 | `nombre_en` | nombre en inglés |
-| `categoria` | `fruta-verdura`, `lacteos`, `cereales-legumbres-frutos-secos`, `endulzantes-salsas`, `proteinas-grasas-especias`, `dulces-snacks`, `bebidas`, `platos-productos` |
+| `categoria` | `fruta-verdura`, `lacteos`, `cereales-legumbres-frutos-secos`, `endulzantes-salsas`, `proteinas-grasas-especias`, `dulces-snacks`, `bebidas`, `platos-productos`, `suplementos` |
 | `estado` | `verde`, `ambar`, `rojo` o `depende`; es el veredicto vigente |
 | `racion_baja` | ración verde, con gramos y medida casera |
 | `limite_alto` | cantidad a la que pasa a ámbar o rojo |
