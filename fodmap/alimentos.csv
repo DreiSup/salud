@@ -1,225 +1,282 @@
 id,alimento,alias,nombre_en,categoria,estado,racion_baja,limite_alto,fodmaps,estado_pdf,fuente,notas,actualizado
-rucula,Rúcula,,Arugula,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-berza-col-forrajera,Berza / col forrajera,,Collard greens,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-mini-mazorca-de-maiz-en-conserva,Mini mazorca de maíz en conserva,maíz baby,Baby corn (canned),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-brotes-de-bambu-en-conserva,Brotes de bambú en conserva,,Bamboo shoots (canned),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-brotes-de-soja,Brotes de soja,germinados de soja,Beansprouts,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-remolacha-encurtida,Remolacha encurtida,,Beetroot (pickled),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-arandanos,Arándanos,arándano azul,Blueberries,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-zanahoria,Zanahoria,,Carrots,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-acelgas,Acelgas,,Chard,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-guindilla-verde,Guindilla verde,chile verde,Chilli (green),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-clementina,Clementina,,Clementine,fruta-verdura,verde,,,,verde,pdf-dvd,El PDF pone clementina en verde y naranjas/mandarinas en moderación,2026-12-22
-pitaya,Pitaya,fruta del dragón,Dragon fruit,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-guayaba-madura,Guayaba madura,,Guava (ripe),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-lechuga-iceberg,Lechuga iceberg,,Iceberg lettuce,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-calabaza-kabocha,Calabaza kabocha,calabaza japonesa,Kabocha squash,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-kale,Kale,col rizada,Kale,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-seta-de-ostra,Seta de ostra,gírgola; pleurotus,Mushrooms (only oyster),fruta-verdura,verde,,,,verde,pdf-dvd,Solo la seta de ostra; el resto de setas y champiñones son rojo,2026-12-22
-aceitunas,Aceitunas,olivas,Olives,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-papaya,Papaya,,Papaya,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-chirivia,Chirivía,,Parsnip,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-patata-blanca,Patata blanca,patata,Potato (white),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-rabano,Rábano,,Radish,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-ruibarbo,Ruibarbo,,Rhubarb,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-lechuga-romana,Lechuga romana,,Romaine lettuce,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-alga-nori,Alga / nori,algas,Seaweed/nori,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-espirulina,Espirulina,,Spirulina,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-carambola,Carambola,,Starfruit,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
-alfalfa,Alfalfa (germinados),,Alfalfa,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-platano-verde,Plátano verde (poco maduro),banana verde,Banana (green),fruta-verdura,ambar,,,,ambar,pdf-dvd,El maduro es rojo,2026-12-22
-remolacha-en-conserva,Remolacha en conserva,,Beetroot (canned),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-pimiento-verde,Pimiento verde,,Bell pepper (green),fruta-verdura,ambar,,,,ambar,pdf-dvd,"Los rojos, amarillos y naranjas están en rojo en el PDF",2026-12-22
-brocoli,Brócoli (cabezas),brécol,Broccoli (heads preferred),fruta-verdura,ambar,,,,ambar,pdf-dvd,Mejor las cabezas que los tallos,2026-12-22
-calabaza-violin-cacahuete,Calabaza violín / cacahuete,calabaza butternut,Butternut squash,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-lechuga-mantecosa-trocadero,Lechuga mantecosa / trocadero,lechuga trocadero,Butter lettuce,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-melon-cantalupo,Melón cantalupo,,Cantaloupe,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-maiz,Maíz,maíz dulce; mazorca,Corn,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-col-repollo,Col / repollo,repollo; col,Cabbage,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-arandano-rojo-fresco,Arándano rojo fresco,,Cranberries (fresh),fruta-verdura,ambar,,,,ambar,pdf-dvd,Los secos son rojo,2026-12-22
-pepino,Pepino,,Cucumber (all),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-berenjena,Berenjena,,Eggplant,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-hojas-de-hinojo,Hojas de hinojo,,Fennel leaves,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-pomelo,Pomelo,,Grapefruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-judias-verdes,Judías verdes,vainas,Green beans,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-melon-honeydew-melon-blanco,Melón honeydew / melón blanco,melón,Honeydew,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-jicama,Jícama,,Jicama,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-kiwi,Kiwi,,Kiwi fruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-limon-y-lima,Limón y lima,limón; lima,Lemons & limes,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-okra,Okra,quingombó,Okra,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-naranja-y-mandarina,Naranja y mandarina,naranja; mandarina,Oranges/Mandarins,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-calabaza-en-conserva,Calabaza en conserva,calabaza,Pumpkin (canned),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-maracuya,Maracuyá,fruta de la pasión,Passion fruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-pina,Piña,,Pineapple,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-frambuesas,Frambuesas,frambuesa,Raspberries,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-cebolleta,Cebolleta (solo parte verde),cebolla tierna parte verde,Scallions (green tops),fruta-verdura,ambar,,,,ambar,pdf-dvd,Solo la parte verde,2026-12-22
-espinacas,Espinacas,espinaca,Spinach,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-calabaza-amarilla-espagueti,Calabaza amarilla / espagueti,,"Squash (yellow, spaghetti)",fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-boniato,Boniato,batata,Sweet potato,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-fresas,Fresas,fresa,Strawberries,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-tomate,Tomate (todos),tomate cherry,Tomatoes (all),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-nabo,Nabo,,Turnip,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-name,Ñame,,Yam,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-calabacin,Calabacín,,Zucchini,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
-manzana,Manzana,,Apples,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-albaricoque,Albaricoque,,Apricot,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-esparragos,Espárragos,espárrago,Asparagus,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-alcachofa,Alcachofa,alcachofas,Artichokes,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-aguacate,Aguacate,,Avocado,fruta-verdura,rojo,,,,rojo,pdf-dvd,El PDF lo pone en rojo; en la sección de grasas dice que el aceite de aguacate sí es bajo,2026-12-22
-platano-maduro,Plátano maduro,banana madura,Bananas (ripe),fruta-verdura,rojo,,,,rojo,pdf-dvd,El verde es ámbar,2026-12-22
-pimiento-rojo-amarillo-o-naranja,"Pimiento rojo, amarillo o naranja",pimiento rojo; pimiento amarillo,"Bell pepper (red, yellow, orange)",fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-moras,Moras,,Blackberries,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-coliflor,Coliflor,,Cauliflower,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-apio,Apio,,Celery,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-cerezas,Cerezas,cereza,Cherries,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-arandano-rojo-seco,Arándano rojo seco,,Cranberries (dried),fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-uvas,Uvas,uva,Grapes,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-ajo,Ajo,ajo en polvo,Garlic,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-puerro,Puerro,,Leeks,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-mango,Mango,,Mango,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-setas-y-champinones,Setas y champiñones (excepto seta de ostra),champiñón; setas,Mushrooms (all but oyster),fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-nectarina,Nectarina,,Nectarine,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-cebolla,Cebolla,cebolla en polvo,Onion,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-melocoton,Melocotón,durazno,Peaches,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-pera,Pera,,Pears,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-guisantes,Guisantes,guisante,Peas,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-ciruela,Ciruela,,Plums,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-pasas,Pasas,uvas pasas,Raisins,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-sandia,Sandía,,Watermelon,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
-bebida-de-almendra,Bebida de almendra,leche de almendra,Almond milk,lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
-queso-curado-duro,Queso curado / duro,queso curado; cheddar; parmesano; manchego curado,Cheese (firm/hard),lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
-leche-de-vaca-sin-lactosa,Leche de vaca sin lactosa,leche sin lactosa,Cow's milk (lactose-free),lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
-yogur-sin-lactosa,Yogur sin lactosa,,Yogurt (lactose-free),lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
-bebida-de-arroz,Bebida de arroz,leche de arroz,Rice milk,lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
-bebida-de-canamo,Bebida de cáñamo,,Hemp milk,lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-bebida-de-avena,Bebida de avena,leche de avena,Oat milk,lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-leche-de-coco-en-lata,Leche de coco en lata,,Coconut milk (canned/tinned),lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-bebida-de-soja,Bebida de soja (de proteína de soja),,Soy milk (made of soy protein) / Soy milk (made of soy beans),lacteos,ambar,,,,ambar,pdf-dvd,La hecha con haba de soja entera es rojo,2026-12-22
-queso-cremoso-blando,Queso cremoso / blando,queso crema; queso fresco; queso de untar,Cheese (cream/soft),lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-queso-cottage,Queso cottage,requesón,Cottage cheese,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-leche-de-vaca,Leche de vaca,leche,Cow milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-leche-de-cabra,Leche de cabra,,Goat milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-leche-de-oveja,Leche de oveja,,Sheep's milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-arrurruz,Arrurruz,,Arrowroot,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-harina-de-trigo-sarraceno,Harina de trigo sarraceno,alforfón; trigo sarraceno,Buckwheat flour (groats),cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-copos-de-maiz,Copos de maíz,corn flakes,Corn flakes,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-harina-de-maiz,Harina de maíz,maicena,Corn/maize flour,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-tortillas-de-maiz,Tortillas de maíz,,Corn tortillas,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-nueces-de-macadamia,Nueces de macadamia,macadamia,Macadamia nuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-polenta,Polenta,mamaliga,Polenta,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-quinoa,Quinoa,quinua,Quinoa (all),cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-cacahuetes,Cacahuetes,cacahuete; maní,Peanuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-pinones,Piñones,,Pine nuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-semillas-de-amapola,Semillas de amapola,,Poppy seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-pipas-de-calabaza,Pipas de calabaza,semillas de calabaza,Pumpkin seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-arroz,Arroz (todos),arroz,Rice (all types),cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-pipas-de-girasol,Pipas de girasol,semillas de girasol,Sunflower seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-harina-de-tapioca,Harina de tapioca,tapioca,Tapioca flour,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-teff,Teff,,Teff,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
-almendras,Almendras,almendra,Almonds,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-harina-de-almendra,Harina de almendra,,Almond flour,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-nueces-de-brasil,Nueces de Brasil,,Brazil nuts,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-pan-sin-gluten,Pan sin gluten (de harinas permitidas),pan sin gluten,Bread (made from approved gluten-free flours),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-pan-de-masa-madre-autentica,Pan de masa madre auténtica (sin levadura),masa madre,"Bread (true sourdough, no yeast)",cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-semillas-de-chia,Semillas de chía,chía,Chia seeds,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-coco-rallado,Coco rallado,coco,Coconut (shredded),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-garbanzos-en-conserva-y-aclarados,Garbanzos en conserva y aclarados,garbanzos,Chickpeas (canned & rinsed),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,Los garbanzos cocidos en casa / secos no se mencionan,2026-12-22
-edamame,Edamame,,Edamame,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-linaza,Linaza,semillas de lino,Flaxseed,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-lentejas-en-conserva-y-aclaradas,Lentejas en conserva y aclaradas,lentejas,Lentils (canned & rinsed),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-copos-de-avena,Copos de avena,avena,Oats (rolled),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-pasta-sin-gluten,Pasta sin gluten (de harinas permitidas),pasta de maíz; pasta de arroz,Pasta/noodles (made from approved gluten-free flours),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-nueces-pecanas,Nueces pecanas,pecanas,Pecans,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-arroz-inflado,Arroz inflado (Rice Krispies),,Rice krispies (rice puffs),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-tempeh,Tempeh,,Tempeh,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-tofu-firme,Tofu firme,tofu,Tofu (firm),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,El sedoso es rojo,2026-12-22
-nueces,Nueces,nuez,Walnuts,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
-amaranto,Amaranto,,Amaranth,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-alubias-cocidas-en-salsa,Alubias cocidas en salsa (baked beans),,Baked beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-cebada,Cebada,,Barley,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-harina-de-garbanzo,Harina de garbanzo,,Besan flour / Chickpea flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-alubias-negras,Alubias negras,frijoles negros,Black beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+agua,Agua,,Water,bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+agua-con-gas-soda,Agua con gas / soda,,Sparkling water/soda water,bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+agua-de-coco,Agua de coco,,Coconut water,bebidas,rojo,100 ml,moderado ~150-177 ml; alto 250 ml,sorbitol;fructanos,rojo,pdf-dvd;monash,https://monashfodmap.com:443/blog/debunking-myth-behind-superfoods/,2026-12-22
+cafe,Café (sin leche),café solo,Coffee (any without milk),bebidas,verde,espresso o café solo,la leche normal añade lactosa,ninguno,verde,pdf-dvd;monash,Con leche sin lactosa o bebida de almendra. https://www.fodmapeveryday.com/the-low-fodmap-diet-coffee-coffee-drinks,2026-12-22
+cafe-con-leche,Café con leche,cortado; capuchino; latte,Coffee with milk,bebidas,depende,"con leche sin lactosa: verde; con leche normal, ~2 cucharadas de leche",un vaso de leche normal es alto,lactosa,,monash;web,El exceso de café puede dar síntomas por la cafeína aunque no tenga FODMAP. https://monashfodmap.com/documents/207/Monash_FODMAP_Resource_-_Step_1_Low_FODMAP_Diet.pdf,2026-12-22
+cerveza,Cerveza,,Beer,bebidas,ambar,375 ml,—,ninguno,ambar,pdf-dvd;monash,Tiene GLUTEN. Los límites de alcohol de Monash siguen en parte las guías de consumo. https://www.fodmapeveryday.com/?p=6526,2026-12-22
+chocolate-a-la-taza,"Chocolate a la taza (cacao, no algarroba)",cacao soluble,"Drinking chocolate (cocoa, cacao but not carob)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+cocteles,Cócteles,combinados,Cocktails,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+destilados,"Destilados (ginebra, vodka, whisky)",ginebra; vodka; whisky,"Spirits (gin, vodka & whiskey)",bebidas,verde,30 ml,—,ninguno,ambar,pdf-dvd;monash,Ojo con los refrescos de mezcla. https://www.fodmapeveryday.com/?p=6526,2026-12-22
+horchata,Horchata de chufa,chufa,Tiger nut horchata,bebidas,depende,desconocida: empieza con un vaso pequeño,—,fructanos,,monash;web,"La chufa parece apta hasta unos 20 g, pero la horchata comercial no está analizada. https://ntro.it.com/are-tigernuts-high-in-fodmap",2026-12-22
+refrescos-con-jmaf,Refrescos con JMAF,,Sodas with HFCS,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+refrescos-light-edulcorados,Refrescos light / edulcorados,coca-cola zero; refresco zero,Soda (diet/artificially sweetened),bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+ron,Ron,,Rum,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+sidra,Sidra (manzana y pera),sidra,Ciders (apple and pear),bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+te-de-manzanilla-o-hinojo,Té de manzanilla o hinojo,manzanilla; hinojo,"Tea (chamomile, fennel)",bebidas,rojo,sin ración baja,alto flojo o cargado,fructanos,rojo,pdf-dvd;monash,https://fodmapeveryday.com/tea-fodmaps,2026-12-22
+te-negro-chai-diente-de-leon,"Té negro, chai, diente de león, kombucha",té negro; kombucha,"Tea (black, chai, dandelion, kombucha)",bebidas,ambar,té negro flojo: libre; cargado: 180-250 ml,datos antiguos daban el té cargado como alto en fructanos,fructanos,ambar,pdf-dvd;monash,Datos antiguos y nuevos de Monash discrepan. https://blog.katescarlata.com/2017/02/06/whats-cup-tea-coffee-options-fodmaper/,2026-12-22
+te-verde-de-menta-jengibre-regaliz,"Té verde, de menta, jengibre, regaliz, rooibos",té verde; menta poleo; rooibos,"Tea (green, peppermint, ginger, licorice, rooibos)",bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+tinto-de-verano,Tinto de verano,,Tinto de verano,bebidas,ambar,1 vaso (~150 ml de vino),—,ninguno,,monash;web,La gaseosa suele llevar sucralosa o acesulfamo (aptos). Ojo si lleva jarabe de glucosa-fructosa. https://alittlebityummy.com/what-alcohol-is-low-fodmap/,2026-12-22
+vino,"Vino (tinto, blanco, cava/champán)",vino; cava,"Wine (red, white and champagne)",bebidas,ambar,150 ml,"vinos dulces y generosos, altos",fructosa,ambar,pdf-dvd;monash,https://www.fodmapeveryday.com/?p=6526,2026-12-22
+vino-dulce-de-postre,Vino dulce / de postre,moscatel; vino dulce,Wine (dessert wines),bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+zumo-de-arandano-rojo-limon-lima,"Zumo de arándano rojo, limón, lima o naranja",zumo de naranja,"Juice (cranberry, lemon, lime, orange)",bebidas,ambar,zumo de naranja ~70 ml (natural),raciones mayores,fructosa;fructanos,ambar,pdf-dvd;monash,Monash daba 125 ml y luego lo bajó. https://www.fodmapeveryday.com/the-best-tools-for-creating-cocktails,2026-12-22
+zumo-de-mango,Zumo de mango,,Mango juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+zumo-de-manzana,Zumo de manzana,,Apple juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+zumo-de-pera,Zumo de pera,,Pear juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+almendras,Almendras,almendra,Almonds,cereales-legumbres-frutos-secos,ambar,10 almendras (12 g),alto a 20 almendras (24 g),gos,ambar,pdf-dvd;monash,https://georgeats.com/posts/resources/low-fodmap-nuts-and-seeds/,2026-12-22
 alubias-cannellini,Alubias cannellini,alubias blancas,Cannellini,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-alubias-judias-secas,Alubias / judías secas,alubias; judías,Beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-anacardos,Anacardos,anacardo,Cashews,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-cocidas-en-salsa,Alubias cocidas en salsa (baked beans),,Baked beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-judias-secas,Alubias / judías secas,alubias; judías,Beans,cereales-legumbres-frutos-secos,rojo,,,gos;fructanos,rojo,pdf-dvd,,2026-12-22
+alubias-negras,Alubias negras,frijoles negros,Black beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-rojas-lata,Alubias rojas de bote,judías rojas; frijoles rojos,Canned kidney beans,cereales-legumbres-frutos-secos,depende,las fuentes discrepan: hasta ~85 g,—,gos,,monash;web,Trátalas como ámbar. Las alubias blancas son rojas. https://alittlebityummy.com/?p=13804,2026-12-22
+amaranto,Amaranto,,Amaranth,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+anacardos,Anacardos,anacardo,Cashews,cereales-legumbres-frutos-secos,rojo,sin ración baja (anacardo activado: 15 g),alto a 15 g,gos;fructanos,rojo,pdf-dvd;monash,https://georgeats.com/posts/resources/low-fodmap-nuts-and-seeds/,2026-12-22
+arroz,Arroz (todos),arroz,Rice (all types),cereales-legumbres-frutos-secos,verde,arroz blanco 190 g cocido; integral 180 g,sin límite conocido,ninguno,verde,pdf-dvd;monash,https://georgeats.com/posts/resources/is-rice-low-fodmap/,2026-12-22
+arroz-inflado,Arroz inflado (Rice Krispies),,Rice krispies (rice puffs),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+arrurruz,Arrurruz,,Arrowroot,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+avellanas,Avellanas,avellana,Hazelnuts,cereales-legumbres-frutos-secos,ambar,~10 avellanas,moderado ~20 avellanas,gos,,monash,Los pesos publicados (24-29 g) parecen altos; confirmar. https://georgeats.com/posts/resources/low-fodmap-nuts-and-seeds/,2026-12-22
+cacahuetes,Cacahuetes,cacahuete; maní,Peanuts,cereales-legumbres-frutos-secos,verde,28 g (32 cacahuetes),sin límite (FODMAP en trazas),ninguno,verde,pdf-dvd;monash,Con cáscara son 75 % comestible: 28 g pelados son unos 37 g con cáscara. https://georgeats.com/posts/resources/low-fodmap-nuts-and-seeds/,2026-12-22
+castanas,Castañas cocidas o asadas,castaña,Chestnuts,cereales-legumbres-frutos-secos,verde,unas 20 cocidas (84 g) según Monash; otras fuentes dicen 10 asadas,—,ninguno,,monash;web,https://devweb.monashfodmap.com/blog/chestnuts-newly-tested-food,2026-12-22
+cebada,Cebada,,Barley,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
 cereales-con-trigo-o-fruta-deshidratada,"Cereales con trigo o fruta deshidratada (muesli, granola)",muesli; granola,Cereal (muesli or granola with wheat or dried fruit),cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-harina-de-coco,Harina de coco,,Coconut flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-cuscus,Cuscús,cous cous,Cous cous,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-noquis,Ñoquis,,Gnocchi,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-pasta-de-lentejas,Pasta de lentejas,,Lentil pasta,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+coco-rallado,Coco rallado,coco,Coconut (shredded),cereales-legumbres-frutos-secos,ambar,30 g de coco rallado; coco fresco 81 g,rallado moderado a 45 g; fresco a 96 g,sorbitol,ambar,pdf-dvd;monash,https://www.fodmapeveryday.com/is-coconut-low-fodmap/,2026-12-22
+copos-de-avena,Copos de avena,avena,Oats (rolled),cereales-legumbres-frutos-secos,ambar,52 g en seco (½ taza),moderado 78 g,fructanos;gos,ambar,pdf-dvd;monash;fodmap-friendly,FODMAP Friendly da 61 g. Ojo con el gluten: la avena solo es sin gluten si está certificada. https://www.fodmapeveryday.com/ingredients/oats,2026-12-22
+copos-de-maiz,Copos de maíz,corn flakes,Corn flakes,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+cuscus,Cuscús,cous cous,Cous cous,cereales-legumbres-frutos-secos,rojo,1-2 cucharadas como máximo,,fructanos,rojo,pdf-dvd,"Alternativas: quinoa, mijo o cuscús de maíz. Tiene GLUTEN.",2026-12-22
+edamame,Edamame,,Edamame,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
 fideos-de-trigo-huevo-udon-o,"Fideos de trigo, huevo, udon o ramen",fideos,"Noodles (egg, udon, ramen, wheat)",cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-pistachos,Pistachos,pistacho,Pistachios,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+garbanzos-en-conserva-y-aclarados,Garbanzos en conserva y aclarados,garbanzos,Chickpeas (canned & rinsed),cereales-legumbres-frutos-secos,ambar,42 g escurridos y aclarados,moderado 84 g,gos,ambar,pdf-dvd;monash,https://georgeats.com/?p=17439,2026-12-22
+harina-de-almendra,Harina de almendra,,Almond flour,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
 harina-de-centeno,Harina de centeno,centeno; pan de centeno,Rye flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-coco,Harina de coco,,Coconut flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-garbanzo,Harina de garbanzo,,Besan flour / Chickpea flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-maiz,Harina de maíz,maicena,Corn/maize flour,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+harina-de-soja,Harina de soja,,Soy flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-tapioca,Harina de tapioca,tapioca,Tapioca flour,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+harina-de-trigo,"Harina de trigo (pan, pasta, bollería, galletas, magdalenas…)",trigo; pan de trigo; pasta de trigo; tortilla de trigo; galletas; bollería,"Wheat flour (includes bread, pasta, cakes, biscuits, cookies, muffins etc.)",cereales-legumbres-frutos-secos,rojo,pan de trigo normal: 1 rebanada (~24-26 g),"2 rebanadas, alto",fructanos,rojo,pdf-dvd;monash,Tiene GLUTEN. https://monashfodmap.com/blog/sourdough-processing-fodmaps/,2026-12-22
+harina-de-trigo-sarraceno,Harina de trigo sarraceno,alforfón; trigo sarraceno,Buckwheat flour (groats),cereales-legumbres-frutos-secos,verde,harina 100 g,grano: sin cuantificar,fructanos,verde,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/low-fodmap-grains-list,2026-12-22
+lentejas-en-conserva-y-aclaradas,Lentejas en conserva y aclaradas,lentejas,Lentils (canned & rinsed),cereales-legumbres-frutos-secos,ambar,46 g,moderado ~65 g; alto 77 g (lenteja roja),gos;fructanos,ambar,pdf-dvd;monash,https://www.fodmapeveryday.com/ingredients/lentils/,2026-12-22
+linaza,Linaza,semillas de lino,Flaxseed,cereales-legumbres-frutos-secos,ambar,15 g (1 cucharada),raciones mayores,gos;fructanos,ambar,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/ibs-friendly-nuts-seeds,2026-12-22
+noquis,Ñoquis,,Gnocchi,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+nueces,Nueces,nuez,Walnuts,cereales-legumbres-frutos-secos,ambar,30 g (10 mitades),"moderado 31 g; alto 36 g, según lo publicado",gos,ambar,pdf-dvd;monash,Los umbrales publicados son raros; confirmar. https://georgeats.com/posts/resources/low-fodmap-nuts-and-seeds/,2026-12-22
+nueces-de-brasil,Nueces de Brasil,,Brazil nuts,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+nueces-de-macadamia,Nueces de macadamia,macadamia,Macadamia nuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+nueces-pecanas,Nueces pecanas,pecanas,Pecans,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pan-de-masa-madre-autentica,Pan de masa madre auténtica (sin levadura),masa madre,"Bread (true sourdough, no yeast)",cereales-legumbres-frutos-secos,ambar,trigo blanco 2 rebanadas (109 g); trigo integral 97 g; espelta 100 % 2 rebanadas (82 g),raciones mayores,fructanos,ambar,pdf-dvd;monash,Tiene GLUTEN. Tiene que ser masa madre auténtica de fermentación larga. https://monashfodmap.com/blog/sourdough-processing-fodmaps/,2026-12-22
+pan-de-molde-integral-trigo,Pan de molde integral de trigo,pan de molde; pan integral; pan de avena; pan bimbo,Wholemeal sandwich bread,cereales-legumbres-frutos-secos,ambar,1 rebanada,"2 rebanadas, alto",fructanos,,monash;web,Tiene GLUTEN y más fructanos que el blanco. El pan de avena y trigo sarraceno de Mercadona lleva harina integral de trigo: mismo criterio. https://ntro.it.com/is-one-slice-of-bread-low-in-fodmap-a-detailed-guide,2026-12-22
+pan-de-pueblo-barra,Pan de pueblo / barra de trigo,barra; baguette; bocadillo; pan blanco; pan de pueblo,White wheat bread,cereales-legumbres-frutos-secos,ambar,1 rebanada (~24 g),Monash da el pan blanco como rojo desde 36 g,fructanos,,monash;web,Tiene GLUTEN. Un bocadillo de media barra es rojo. https://www.fodmapeveryday.com/how-to-choose-low-fodmap-bread/,2026-12-22
+pan-sin-gluten,Pan sin gluten (de harinas permitidas),pan sin gluten,Bread (made from approved gluten-free flours),cereales-legumbres-frutos-secos,depende,2 rebanadas (52-62 g),"pan sin gluten multicereal: 1 rebanada (32 g); 2 rebanadas, alto",fructanos;fructosa,ambar,pdf-dvd;monash,Depende de la marca. https://monashfodmap.com/blog/gluten-and-ibs,2026-12-22
+pasta-de-lentejas,Pasta de lentejas,,Lentil pasta,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pasta-sin-gluten,Pasta sin gluten (de harinas permitidas),pasta de maíz; pasta de arroz,Pasta/noodles (made from approved gluten-free flours),cereales-legumbres-frutos-secos,verde,1 taza cocida (~145 g) de pasta de maíz,sin límite conocido,ninguno,ambar,pdf-dvd;monash,Revisa que no lleve harina de legumbres ni inulina. https://casadesante.com/blogs/low-fodmap-life/low-fodmap-grains-list,2026-12-22
+picos-reganas,Picos / regañás,picos; regañás; colines; rosquilletas,Spanish breadsticks,cereales-legumbres-frutos-secos,ambar,un puñado pequeño (~15-20 g),—,fructanos,,monash;web,Son harina de trigo: mismo criterio que el pan blanco. Tienen GLUTEN. https://www.fodmapeveryday.com/how-to-choose-low-fodmap-bread/,2026-12-22
+pinones,Piñones,,Pine nuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+pipas-de-calabaza,Pipas de calabaza,semillas de calabaza,Pumpkin seeds,cereales-legumbres-frutos-secos,verde,23 g (2 cucharadas),sin límite conocido,ninguno,verde,pdf-dvd;monash,https://www.fodmapeveryday.com/?p=3155,2026-12-22
+pipas-de-girasol,Pipas de girasol,semillas de girasol,Sunflower seeds,cereales-legumbres-frutos-secos,ambar,"las fuentes discrepan: 6 g (2 cucharaditas, Monash 2021) o 50 g",raciones mayores,fructanos,verde,pdf-dvd;monash,Confirmar en la app. https://casadesante.com/blogs/low-fodmap-life/ibs-friendly-nuts-seeds,2026-12-22
+pistachos,Pistachos,pistacho,Pistachios,cereales-legumbres-frutos-secos,rojo,sin ración baja,GOS alto a 11 g,gos;fructanos,rojo,pdf-dvd;monash,https://georgeats.com/posts/resources/low-fodmap-nuts-and-seeds/,2026-12-22
+polenta,Polenta,mamaliga,Polenta,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+quinoa,Quinoa,quinua,Quinoa (all),cereales-legumbres-frutos-secos,verde,155 g cocida (1 taza),sin límite conocido,ninguno,verde,pdf-dvd;monash,https://www.fodmapeveryday.com/ingredients/quinoa,2026-12-22
+semillas-de-amapola,Semillas de amapola,,Poppy seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+semillas-de-chia,Semillas de chía,chía,Chia seeds,cereales-legumbres-frutos-secos,verde,24 g (2 cucharadas),sin límite conocido,fructanos,ambar,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/ibs-friendly-nuts-seeds,2026-12-22
 semola,Sémola,,Semolina,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
 soja-en-grano,Soja en grano,,Soy beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-harina-de-soja,Harina de soja,,Soy flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+teff,Teff,,Teff,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+tempeh,Tempeh,,Tempeh,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+tofu-firme,Tofu firme,tofu,Tofu (firm),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,El sedoso es rojo,2026-12-22
 tofu-sedoso,Tofu sedoso,,Tofu (silken),cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-harina-de-trigo,"Harina de trigo (pan, pasta, bollería, galletas, magdalenas…)",trigo; pan de trigo; pasta de trigo; tortilla de trigo; galletas; bollería,"Wheat flour (includes bread, pasta, cakes, biscuits, cookies, muffins etc.)",cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
-mantequilla,Mantequilla,,Butter,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-salsa-barbacoa-ketchup-sin-cebolla-ajo,"Salsa barbacoa / kétchup sin cebolla, ajo en polvo ni JMAF",ketchup; kétchup; barbacoa,BBQ sauce/ketchup (made without onion or garlic powder & HFCS),endulzantes-salsas,verde,,,,verde,pdf-dvd,"Solo si no llevan cebolla, ajo en polvo ni jarabe de glucosa-fructosa",2026-12-22
-sirope-de-arce,Sirope de arce,,Maple Syrup,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-margarina,Margarina,,Margarine,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-mayonesa,Mayonesa,,Mayonnaise,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-mostaza,Mostaza,,Mustard,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-pasta-de-gambas,Pasta de gambas,,Shrimp paste,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-extracto-de-vainilla,Extracto de vainilla,vainilla,Vanilla extract,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-vegemite,Vegemite,,Vegemite,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-vinagre,"Vinagre (manzana, malta, vino tinto)",vinagre,"Vinegar (apple cider, malt, red wine)",endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
-vinagre-balsamico,Vinagre balsámico,,Balsamic vinegar,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-cacao-en-polvo,Cacao en polvo,cacao,Cocoa powder,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-miso,Miso,,Miso,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-salsa-de-soja-de-pescado-y,"Salsa de soja, de pescado y de ostras",salsa de soja,"Soy, fish & oyster sauce",endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-salsa-agridulce,Salsa agridulce,,Sweet/sour sauce,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-edulcorantes,"Edulcorantes (Equal, Stevia, fruta del monje, Splenda)",stevia; sucralosa; aspartamo,"Sweeteners (Equal, Stevia, Monk Fruit, & Splenda)",endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-salsa-worcestershire,Salsa Worcestershire,salsa perrins,Worcestershire sauce,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-agave,Agave,sirope de agave,Agave,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-pasta-de-curry,Pasta de curry,,Curry paste,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-eritritol,Eritritol,E968,Erythritol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-salsa-gravy,Salsa gravy (la mayoría),,Gravy mix (most),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-jarabe-de-maiz-alto-en-fructosa,Jarabe de maíz alto en fructosa (JMAF),jarabe de glucosa-fructosa,High fructose corn syrup (HFCS),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-miel,Miel,,Honey,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-hummus,Hummus,,Hummus,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-mermelada,Mermelada,confitura,Jam,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,El PDF la pone en rojo de forma general,2026-12-22
-maltitol-y-manitol,Maltitol y manitol,E965; E421,Maltitol & mannitol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-melaza,Melaza,,Molasses,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-salsas-para-pasta,Salsas para pasta (la mayoría),tomate frito; salsa de tomate,Pasta sauces (most),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-sorbitol-y-xilitol,Sorbitol y xilitol,E420; E967,Sorbitol & xylitol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-tzatziki,Tzatziki,,Tzatziki,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-hierbas-y-especias,Hierbas y especias (frescas y secas),especias; hierbas; orégano; pimentón; comino,All herbs & spices (fresh & dried),proteinas-grasas-especias,verde,,,,verde,pdf-dvd,Excepto ajo en polvo y cebolla en polvo,2026-12-22
-ajo-en-polvo-y-cebolla-en,Ajo en polvo y cebolla en polvo,,Garlic & onion powders,proteinas-grasas-especias,rojo,,,,rojo,pdf-dvd,,2026-12-22
-proteinas-animales,"Proteínas animales (carne, pescado, huevo)",carne; pollo; pescado; huevo; ternera; atún; cerdo; pavo,All animal proteins,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,"Excepto rebozadas o con endulzantes altos en FODMAP, cebolla o ajo en polvo",2026-12-22
-grasas-y-aceites,"Grasas y aceites (mantequilla, aguacate, coco, oliva, cacahuete)",aceite; aceite de oliva; aceite de aguacate; aceite de coco,All fats & oils,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,,2026-12-22
-aceite-infusionado-con-ajo-o-cebolla,Aceite infusionado con ajo o cebolla,aceite de ajo,Garlic-infused and onion-infused oils,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,Conserva el sabor sin los FODMAP,2026-12-22
+tortillas-de-maiz,Tortillas de maíz,,Corn tortillas,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+tortillas-de-trigo,"Tortillas de trigo (burritos, fajitas)",tortilla de trigo; wrap; fajita; burrito; tortilla de avena,Wheat tortillas,cereales-legumbres-frutos-secos,ambar,1 tortilla (~35 g; dato sin confirmar),raciones mayores,fructanos,,monash;web,Tiene GLUTEN. Las de maíz 100 % son verdes. Las de avena 51 % también llevan trigo. https://ntro.it.com/are-white-tortillas-low-in-fodmap,2026-12-22
+tortitas-de-maiz,Tortitas de maíz,tortitas de maíz inflado,Corn cakes,cereales-legumbres-frutos-secos,verde,2 tortitas,—,ninguno,,monash;web,"Revisa las de sabores (cebolla, queso). https://www.dietvsdisease.org/wp-content/uploads/2021/06/Ultimate-Low-FODMAP-food-list-DvD-Community.pdf",2026-12-22
+barritas-de-muesli,Barritas de muesli,,Muesli bars,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+bolleria-de-harina-de-trigo,"Bollería de harina de trigo (galletas, bizcochos, pretzels…)",galletas; bizcocho; bollería,Baked goods made from wheat flour,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+chocolate-con-leche-y-blanco,Chocolate con leche y blanco,chocolate con leche; chocolate blanco,Chocolate (milk and white),dulces-snacks,ambar,chocolate con leche: 20 g (FODMAP Friendly: 30 g),raciones mayores,lactosa,rojo,pdf-dvd;monash;fodmap-friendly,El PDF lo pone en rojo; con ración pequeña es bajo. https://www.fodmapeveryday.com/all-about-milk-chocolate/,2026-12-22
+chocolate-negro,Chocolate negro (70 %+),chocolate negro,"Chocolate (dark, 70%+ cocoa ideal)",dulces-snacks,ambar,30 g,raciones mayores,lactosa;fructanos,ambar,pdf-dvd;monash,FODMAP Friendly da un máximo de 100 g. https://rachelpaulsfood.com/is-chocolate-low-fodmap-can-you-have-chocolate-on-the-fodmap-diet/,2026-12-22
+fruta-deshidratada,Fruta deshidratada,orejones; dátiles; higos secos,Dried fruit,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+gelatina,Gelatina,,Jello/jelly/gelatin,dulces-snacks,ambar,,,,ambar,pdf-dvd,,2026-12-22
 nachos-de-maiz,Nachos de maíz,totopos,Corn chips,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
 palomitas,Palomitas,,Popcorn,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
 patatas-fritas-de-bolsa,"Patatas fritas de bolsa (sencillas, con sal)",patatas chips,"Potato chips/crisps (plain, salted)",dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
 pretzels-sin-gluten,Pretzels sin gluten,,Pretzels (made from gluten free flours),dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
-tortitas-de-arroz-crackers-de-arroz,Tortitas de arroz / crackers de arroz / pan crujiente,tortitas de arroz,Rice crackers/cakes/crispbread,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
-chocolate-negro,Chocolate negro (70 %+),chocolate negro,"Chocolate (dark, 70%+ cocoa ideal)",dulces-snacks,ambar,,,,ambar,pdf-dvd,,2026-12-22
-gelatina,Gelatina,,Jello/jelly/gelatin,dulces-snacks,ambar,,,,ambar,pdf-dvd,,2026-12-22
-bolleria-de-harina-de-trigo,"Bollería de harina de trigo (galletas, bizcochos, pretzels…)",galletas; bizcocho; bollería,Baked goods made from wheat flour,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
-chocolate-con-leche-y-blanco,Chocolate con leche y blanco,chocolate con leche; chocolate blanco,Chocolate (milk and white),dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
-barritas-de-muesli,Barritas de muesli,,Muesli bars,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
-fruta-deshidratada,Fruta deshidratada,orejones; dátiles; higos secos,Dried fruit,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
 snacks-con-cebolla-o-ajo-en,Snacks con cebolla o ajo en polvo,,Chips or snacks (with onion or garlic powder),dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
-cafe,Café (sin leche),café solo,Coffee (any without milk),bebidas,verde,,,,verde,pdf-dvd,Con leche normal pasa a depender de la lactosa,2026-12-22
-te-verde-de-menta-jengibre-regaliz,"Té verde, de menta, jengibre, regaliz, rooibos",té verde; menta poleo; rooibos,"Tea (green, peppermint, ginger, licorice, rooibos)",bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
-agua,Agua,,Water,bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
-refrescos-light-edulcorados,Refrescos light / edulcorados,coca-cola zero; refresco zero,Soda (diet/artificially sweetened),bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
-agua-con-gas-soda,Agua con gas / soda,,Sparkling water/soda water,bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
-cerveza,Cerveza,,Beer,bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-chocolate-a-la-taza,"Chocolate a la taza (cacao, no algarroba)",cacao soluble,"Drinking chocolate (cocoa, cacao but not carob)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-zumo-de-arandano-rojo-limon-lima,"Zumo de arándano rojo, limón, lima o naranja",zumo de naranja,"Juice (cranberry, lemon, lime, orange)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-destilados,"Destilados (ginebra, vodka, whisky)",ginebra; vodka; whisky,"Spirits (gin, vodka & whiskey)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-te-negro-chai-diente-de-leon,"Té negro, chai, diente de león, kombucha",té negro; kombucha,"Tea (black, chai, dandelion, kombucha)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-vino,"Vino (tinto, blanco, cava/champán)",vino; cava,"Wine (red, white and champagne)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
-zumo-de-manzana,Zumo de manzana,,Apple juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-agua-de-coco,Agua de coco,,Coconut water,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-sidra,Sidra (manzana y pera),sidra,Ciders (apple and pear),bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-cocteles,Cócteles,combinados,Cocktails,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-zumo-de-mango,Zumo de mango,,Mango juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-zumo-de-pera,Zumo de pera,,Pear juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-ron,Ron,,Rum,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-refrescos-con-jmaf,Refrescos con JMAF,,Sodas with HFCS,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-te-de-manzanilla-o-hinojo,Té de manzanilla o hinojo,manzanilla; hinojo,"Tea (chamomile, fennel)",bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
-vino-dulce-de-postre,Vino dulce / de postre,moscatel; vino dulce,Wine (dessert wines),bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+tortitas-de-arroz-crackers-de-arroz,Tortitas de arroz / crackers de arroz / pan crujiente,tortitas de arroz,Rice crackers/cakes/crispbread,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
+agave,Agave,sirope de agave,Agave,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alioli,Alioli,allioli; salsa de ajo,Aioli,endulzantes-salsas,rojo,—,—,fructanos,,monash;web,Lleva ajo. La mayonesa normal es verde. https://www.gourmendfoods.com/blogs/learn/is-mayo-low-fodmap,2026-12-22
+azucar,Azúcar (sacarosa),azúcar blanco; azúcar moreno,Sugar,endulzantes-salsas,verde,cantidades normales,—,ninguno,,monash,https://www.fodmapeveryday.com/ingredients/sugar,2026-12-22
+cacao-en-polvo,Cacao en polvo,cacao,Cocoa powder,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+crema-de-cacahuete,Crema de cacahuete,mantequilla de cacahuete; peanut butter,Peanut butter,endulzantes-salsas,verde,2 cucharadas (~32 g),sin límite conocido,ninguno,,pdf-dvd,"Solo si es 100 % cacahuete o sin ingredientes altos en FODMAP (miel, jarabes, inulina). https://www.dietvsdisease.org/wp-content/uploads/2021/06/Ultimate-Low-FODMAP-food-list-DvD-Community.pdf",2026-12-22
+edulcorantes,"Edulcorantes (Equal, Stevia, fruta del monje, Splenda)",stevia; sucralosa; aspartamo,"Sweeteners (Equal, Stevia, Monk Fruit, & Splenda)",endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+eritritol,Eritritol,E968,Erythritol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+extracto-de-vainilla,Extracto de vainilla,vainilla,Vanilla extract,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+hummus,Hummus,,Hummus,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+jarabe-de-maiz-alto-en-fructosa,Jarabe de maíz alto en fructosa (JMAF),jarabe de glucosa-fructosa,High fructose corn syrup (HFCS),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+maltitol-y-manitol,Maltitol y manitol,E965; E421,Maltitol & mannitol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+mantequilla,Mantequilla,,Butter,endulzantes-salsas,verde,1 cucharada (~19 g),sin máximo,lactosa,verde,pdf-dvd;monash,https://www.karlijnskitchen.com/?p=16545,2026-12-22
+margarina,Margarina,,Margarine,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+mayonesa,Mayonesa,,Mayonnaise,endulzantes-salsas,verde,2 cucharadas,,ninguno,verde,pdf-dvd,El alioli es rojo (lleva ajo).,2026-12-22
+melaza,Melaza,,Molasses,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+membrillo,Dulce de membrillo,,Quince paste,endulzantes-salsas,ambar,½ cucharada,raciones mayores,fructosa,,monash;web,"Solo se ha analizado la pasta, no la fruta. https://www.dietvsdisease.org/wp-content/uploads/2021/06/Ultimate-Low-FODMAP-food-list-DvD-Community.pdf",2026-12-22
+mermelada,Mermelada,confitura,Jam,endulzantes-salsas,depende,mermelada de fresa con azúcar: 40 g (2 cucharadas),con jarabe de glucosa-fructosa: 14 g,fructosa,rojo,pdf-dvd;monash,El PDF la pone en rojo en general. Depende de la fruta y del endulzante. https://www.fodmapeveryday.com/ingredients/strawberries/,2026-12-22
+miel,Miel,,Honey,endulzantes-salsas,rojo,7 g (1 cucharadita); miel de trébol 3 g,"~1 cucharada, alto",fructosa,rojo,pdf-dvd;monash,FODMAP Friendly no encontró ración baja. https://www.fodmapeveryday.com/is-honey-low-fodmap,2026-12-22
+miso,Miso,,Miso,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+mostaza,Mostaza,,Mustard,endulzantes-salsas,verde,1 cucharada,,ninguno,verde,pdf-dvd,Evita las que lleven ajo o cebolla.,2026-12-22
+pasta-de-curry,Pasta de curry,,Curry paste,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pasta-de-gambas,Pasta de gambas,,Shrimp paste,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+salsa-agridulce,Salsa agridulce,,Sweet/sour sauce,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+salsa-barbacoa-ketchup-sin-cebolla-ajo,"Salsa barbacoa / kétchup sin cebolla, ajo en polvo ni JMAF",ketchup; kétchup; barbacoa,BBQ sauce/ketchup (made without onion or garlic powder & HFCS),endulzantes-salsas,ambar,ketchup ~13 g (1 cucharada),,fructanos;fructosa,verde,pdf-dvd;monash,"Solo si no lleva cebolla, ajo en polvo ni jarabe de glucosa-fructosa. https://alittlebityummy.com/8-condiments-you-might-not-know-are-low-fodmap/",2026-12-22
+salsa-de-soja-de-pescado-y,"Salsa de soja, de pescado y de ostras",salsa de soja,"Soy, fish & oyster sauce",endulzantes-salsas,verde,salsa de soja 42 g (2 cucharadas),sin límite ámbar conocido,fructanos,ambar,pdf-dvd;monash,Suele llevar TRIGO (gluten): mejor tamari sin gluten. https://www.fodmapeveryday.com/comparing-soy-sauce/,2026-12-22
+salsa-gravy,Salsa gravy (la mayoría),,Gravy mix (most),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+salsa-worcestershire,Salsa Worcestershire,salsa perrins,Worcestershire sauce,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+salsas-para-pasta,Salsas para pasta (la mayoría),tomate frito; salsa de tomate,Pasta sauces (most),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+sirope-de-arce,Sirope de arce,,Maple Syrup,endulzantes-salsas,ambar,"1 cucharada (20 ml), según un dato de junio de 2026",moderado 40 ml; alto 51 ml,fructanos,verde,pdf-dvd;monash,Antes se daba 50 g como bajo. https://www.fodmapeveryday.com/ingredients/maple-syrup/,2026-12-22
+sorbitol-y-xilitol,Sorbitol y xilitol,E420; E967,Sorbitol & xylitol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+tomate-frito,Tomate frito / sofrito,sofrito; salsa de tomate,Spanish tomato sauce,endulzantes-salsas,depende,sin cebolla ni ajo: ~2 cucharadas,sofrito con cebolla: rojo,fructanos;fructosa,,monash;web,https://fodmapeveryday.com/tomatoes-tomato-products-fodmaper/,2026-12-22
+tzatziki,Tzatziki,,Tzatziki,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+vegemite,Vegemite,,Vegemite,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+vinagre,"Vinagre (manzana, malta, vino tinto)",vinagre,"Vinegar (apple cider, malt, red wine)",endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+vinagre-balsamico,Vinagre balsámico,,Balsamic vinegar,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+aceitunas,Aceitunas,olivas,Olives,fruta-verdura,verde,hasta ~15 pequeñas,,ninguno,verde,pdf-dvd,Las aliñadas o gazpachas llevan ajo: depende. https://cookgem.com/?p=26297,2026-12-22
+acelgas,Acelgas,,Chard,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+aguacate,Aguacate,,Avocado,fruta-verdura,ambar,60 g (antes 30 g),raciones mayores,sorbitol,rojo,pdf-dvd;monash;fodmap-friendly,"El PDF lo pone en rojo. Monash lo volvió a analizar: 60 g es bajo. El polyol es perseitol, que antes se clasificaba como sorbitol. FODMAP Friendly da 80 g. https://monashfodmap.com/blog/avocado-and-fodmaps-a-smashing-new-discovery/",2026-12-22
+ajo,Ajo,ajo en polvo,Garlic,fruta-verdura,rojo,sin ración baja (ajo encurtido: 3 g),alto desde ~1 diente,fructanos,rojo,pdf-dvd;monash,Alternativa: aceite infusionado con ajo. https://www.fodmapeveryday.com/yes-you-can-eat-garlic-and-onion-on-the-low-fodmap-diet-heres-how,2026-12-22
+albaricoque,Albaricoque,,Apricot,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alcachofa,Alcachofa,alcachofas,Artichokes,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alcachofa-conserva,Corazones de alcachofa en conserva,alcachofa de bote,Canned artichoke hearts,fruta-verdura,ambar,~50-75 g escurridos,raciones mayores,fructanos,,monash;web,La alcachofa fresca es roja. https://monashfodmap.com/documents/207/Monash_FODMAP_Resource_-_Step_1_Low_FODMAP_Diet.pdf,2026-12-22
+alfalfa,Alfalfa (germinados),,Alfalfa,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+alga-nori,Alga / nori,algas,Seaweed/nori,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+apio,Apio,,Celery,fruta-verdura,ambar,10 g (~¼ de rama) según Monash,raciones mayores,manitol,rojo,pdf-dvd;monash,Las fuentes discrepan: otras guías dan 51 g. https://www.eastewart.com/nutrition-tips/low-fodmap-vegetables/,2026-12-22
+arandano-rojo-fresco,Arándano rojo fresco,,Cranberries (fresh),fruta-verdura,ambar,,,,ambar,pdf-dvd,Los secos son rojo,2026-12-22
+arandano-rojo-seco,Arándano rojo seco,,Cranberries (dried),fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+arandanos,Arándanos,arándano azul,Blueberries,fruta-verdura,verde,125 g (1 taza),raciones mayores (fructanos),fructanos,verde,pdf-dvd;monash,https://georgeats.com/?p=13277,2026-12-22
+berenjena,Berenjena,,Eggplant,fruta-verdura,ambar,75 g,moderado ~182 g,sorbitol,ambar,pdf-dvd;monash,https://monashfodmap.com/blog/fodmap-stacking-can-i-overeat-green,2026-12-22
+berza-col-forrajera,Berza / col forrajera,,Collard greens,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+boniato,Boniato,batata,Sweet potato,fruta-verdura,ambar,75 g (½ taza),moderado 100 g; alto ~112 g,manitol,ambar,pdf-dvd;monash,https://www.healthline.com/nutrition/sweet-potato-fodmap,2026-12-22
+brocoli,Brócoli (cabezas),brécol,Broccoli (heads preferred),fruta-verdura,ambar,75 g de cabezas,moderado 208 g; alto 279 g,fructosa,ambar,pdf-dvd;monash,Los tallos tienen más fructosa: ver tallos-brocoli. https://monashfodmap.com/blog/newly-tested-and-retested-foods-broccoli-and-broccolini/,2026-12-22
+brotes-de-bambu-en-conserva,Brotes de bambú en conserva,,Bamboo shoots (canned),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+brotes-de-soja,Brotes de soja,germinados de soja,Beansprouts,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+calabacin,Calabacín,,Zucchini,fruta-verdura,ambar,65 g,moderado ~70-100 g,fructanos,ambar,pdf-dvd;monash;fodmap-friendly,FODMAP Friendly da 75 g. https://gourmendfoods.com/blogs/learn/is-zucchini-low-fodmap,2026-12-22
+calabaza-amarilla-espagueti,Calabaza amarilla / espagueti,,"Squash (yellow, spaghetti)",fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+calabaza-en-conserva,Calabaza en conserva,calabaza,Pumpkin (canned),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+calabaza-kabocha,Calabaza kabocha,calabaza japonesa,Kabocha squash,fruta-verdura,verde,~75 g,raciones mayores (manitol),manitol,verde,pdf-dvd;monash,Fuente débil; confirmar en la app de Monash. https://www.healthylife.com.au/learn/is-pumpkin-low-fodmap,2026-12-22
+calabaza-violin-cacahuete,Calabaza violín / cacahuete,calabaza butternut,Butternut squash,fruta-verdura,ambar,45 g,moderado ~63-75 g,manitol;gos,ambar,pdf-dvd;monash,"Las fuentes discrepan: otra da 63 g bajo, 75 g moderado y 85 g alto. https://casadesante.com/blogs/low-fodmap-life/the-butternut-squash-fodmap-guide-portions-mannitol-ibs",2026-12-22
+caqui,Caqui,kaki; persimon,Persimmon,fruta-verdura,ambar,~60 g,raciones mayores,fructanos,,monash;web,https://georgeats.com/posts/resources/low-fodmap-fruits-recipes-that-use-them/,2026-12-22
+carambola,Carambola,,Starfruit,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+cebolla,Cebolla,cebolla en polvo,Onion,fruta-verdura,rojo,cebolla roja 10 g (Monash); cebolla dorada 26 g (FODMAP Friendly),cebolla blanca moderada a 12 g; dorada alta a 30 g,fructanos,rojo,pdf-dvd;monash;fodmap-friendly,"En la práctica, evitarla. https://www.fodmapeveryday.com/yes-you-can-eat-garlic-and-onion-on-the-low-fodmap-diet-heres-how",2026-12-22
+cebolleta,Cebolleta (solo parte verde),cebolla tierna parte verde,Scallions (green tops),fruta-verdura,verde,40 g de la parte verde (antes 48 g),las fuentes discrepan,fructanos,ambar,pdf-dvd;monash,Solo la parte verde. https://www.fodmapeveryday.com/?p=20300,2026-12-22
+cerezas,Cerezas,cereza,Cherries,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+chirimoya,Chirimoya,,Custard apple,fruta-verdura,rojo,alguna fuente da ~30 g,—,fructosa;sorbitol,,monash;web,https://ntro.it.com/are-custard-apples-low-in-fodmap-serving-sizes-and-expert-advice,2026-12-22
+chirivia,Chirivía,,Parsnip,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+ciruela,Ciruela,,Plums,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+clementina,Clementina,,Clementine,fruta-verdura,ambar,90 g (1 mediana),raciones mayores,fructanos,verde,pdf-dvd;monash,Mismo dato que la mandarina. https://www.fodmapeveryday.com/ingredients/mandarins/,2026-12-22
+col-de-milan,Col de Milán (savoy),col rizada savoy; col savoy,Savoy cabbage,fruta-verdura,ambar,40 g,moderado 55 g,fructanos,,monash,https://www.fodmapeveryday.com/?p=22868,2026-12-22
+col-repollo,Col / repollo,repollo; col,Cabbage,fruta-verdura,ambar,75 g,raciones mayores,sorbitol,ambar,pdf-dvd;monash,Col blanca o repollo. Lombarda y col de Milán tienen fichas aparte. https://www.fodmapeveryday.com/?p=22868,2026-12-22
+coliflor,Coliflor,,Cauliflower,fruta-verdura,rojo,blanca: alta a 75 g (dato antiguo),—,manitol,rojo,pdf-dvd;monash,La coliflor morada es baja en 75 g. Una fuente habla de una actualización de mayo de 2025 que haría baja ¾ de taza de coliflor blanca; sin confirmar. https://www.fodmapeveryday.com/ingredients/cauliflower/,2026-12-22
+datiles,Dátiles (Medjool),dátil,Dates (Medjool),fruta-verdura,ambar,1 dátil (~20 g),moderado 2 dátiles (40 g); sorbitol alto a 3,fructanos;sorbitol,,monash,Un dátil pequeño (~8 g) entra de sobra. https://www.karlijnskitchen.com/en/are-dates-low-fodmap/,2026-12-22
+esparragos,Espárragos,espárrago,Asparagus,fruta-verdura,rojo,⅔ a 1 espárrago verde (~12 g),raciones mayores,fructosa;fructanos,rojo,pdf-dvd;monash,Los blancos en conserva no están analizados; trátalos igual. https://gourmendfoods.com/blogs/learn/is-asparagus-low-fodmap,2026-12-22
+espinacas,Espinacas,espinaca,Spinach,fruta-verdura,verde,baby: 75 g; adulta: sin FODMAP detectados,espinaca baby: moderada ~150 g,fructanos,ambar,pdf-dvd;monash,https://scienceinsights.org/low-fodmap-vegetables-full-list-and-serving-sizes/,2026-12-22
+espirulina,Espirulina,,Spirulina,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+frambuesas,Frambuesas,frambuesa,Raspberries,fruta-verdura,ambar,60 g (~30 frambuesas),raciones mayores,fructosa,ambar,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/are-raspberries-low-fodmap,2026-12-22
+fresas,Fresas,fresa,Strawberries,fruta-verdura,ambar,65 g (~5 fresas),moderado 75 g; alto 100 g,fructosa,ambar,pdf-dvd;monash,https://monashfodmap.com/blog/retested-foods-just-in-time-for-aussie-summer-strawberries-grapes/,2026-12-22
+granada,Granada,,Pomegranate,fruta-verdura,ambar,~45 g de granos (⅓ taza),fructanos a partir de 55 g,fructanos,,monash;web,https://www.eastewart.com/digestive-health/low-fodmap-fruits/,2026-12-22
+guayaba-madura,Guayaba madura,,Guava (ripe),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+guindilla-verde,Guindilla verde,chile verde,Chilli (green),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+guisantes,Guisantes,guisante,Peas,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+higos,Higos frescos o secos,higo; brevas,Figs,fruta-verdura,rojo,4-7 g (prácticamente nada),—,fructanos;fructosa,,monash;web,https://www.eastewart.com/digestive-health/low-fodmap-fruits/,2026-12-22
+hojas-de-hinojo,Hojas de hinojo,,Fennel leaves,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+jicama,Jícama,,Jicama,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+judias-verdes,Judías verdes,vainas,Green beans,fruta-verdura,ambar,75 g (~15 judías),moderado 125 g (25 judías),sorbitol,ambar,pdf-dvd;monash,El FODMAP responsable no está confirmado. https://www.eastewart.com/nutrition-tips/low-fodmap-vegetables/,2026-12-22
+kale,Kale,col rizada,Kale,fruta-verdura,verde,75 g,lacinato: moderado a 222 g,fructanos,verde,pdf-dvd;monash,FODMAP Friendly da 30 g para el kale rizado. https://www.fodmapeveryday.com/ingredients/kale,2026-12-22
+kiwi,Kiwi,,Kiwi fruit,fruta-verdura,verde,150 g (2 pequeños pelados),kiwi verde moderado ~275 g; kiwi amarillo ~178 g,fructanos,ambar,pdf-dvd;monash,FODMAP Friendly da un máximo de 375 g. https://www.fodmapeveryday.com/ingredients/kiwi/,2026-12-22
+lechuga-iceberg,Lechuga iceberg,,Iceberg lettuce,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+lechuga-mantecosa-trocadero,Lechuga mantecosa / trocadero,lechuga trocadero,Butter lettuce,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+lechuga-romana,Lechuga romana,,Romaine lettuce,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+limon-y-lima,Limón y lima,limón; lima,Lemons & limes,fruta-verdura,verde,125 ml de zumo,zumo de limón: fructanos moderados a 172 ml,fructanos,ambar,pdf-dvd;monash,https://www.fodmapeveryday.com/?p=27286,2026-12-22
+lombarda,Lombarda (col roja),col lombarda; col roja,Red cabbage,fruta-verdura,ambar,75 g,raciones mayores,fructanos,,monash,Otra fuente da hasta 100 g. https://casadesante.com/blogs/low-fodmap-life/is-cabbage-low-fodmap,2026-12-22
+maiz,Maíz,maíz dulce; mazorca,Corn,fruta-verdura,ambar,38 g de maíz fresco (~½ mazorca),moderado ~¾ de mazorca,sorbitol,ambar,pdf-dvd;monash,Maíz dulce en lata: ver maiz-dulce-lata. https://alittlebityummy.com/ingredients/sweet-corn/,2026-12-22
+maiz-dulce-lata,Maíz dulce en lata,maíz en lata; maíz dulce,"Sweetcorn, canned",fruta-verdura,ambar,75 g escurrido y aclarado (las fuentes discrepan),"otra fuente: 10 g bajo, 75 g alto",sorbitol;gos,,monash,Fuentes contradictorias: prudencia con raciones pequeñas. https://casadesante.com/blogs/low-fodmap-life/is-corn-low-fodmap,2026-12-22
+mango,Mango,,Mango,fruta-verdura,rojo,las fuentes discrepan: 8 g o ~40 g,moderado desde 9 g (según una fuente),fructosa,rojo,pdf-dvd;monash,El mango seco es alto. https://www.eastewart.com/digestive-health/low-fodmap-fruits/,2026-12-22
+manzana,Manzana,,Apples,fruta-verdura,rojo,~20-27 g (un trocito),moderado ~31 g; una manzana entera es alta,fructosa;sorbitol,rojo,pdf-dvd;monash,https://www.fodmapeveryday.com/are-apples-low-fodmap,2026-12-22
+maracuya,Maracuyá,fruta de la pasión,Passion fruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+melocoton,Melocotón,durazno,Peaches,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+melon-cantalupo,Melón cantalupo,,Cantaloupe,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+melon-honeydew-melon-blanco,Melón honeydew / melón blanco,melón,Honeydew,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+mini-mazorca-de-maiz-en-conserva,Mini mazorca de maíz en conserva,maíz baby,Baby corn (canned),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+moras,Moras,,Blackberries,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+nabo,Nabo,,Turnip,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+name,Ñame,,Yam,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+naranja-y-mandarina,Naranja y mandarina,naranja; mandarina,Oranges/Mandarins,fruta-verdura,ambar,naranja: 130 g (1 mediana); mandarina: 90 g (1 mediana),raciones mayores,fructanos;fructosa,ambar,pdf-dvd;monash,La ración de mandarina se cambió en septiembre de 2022 (antes 125 g). Una mandarina de 119 g entera da unos 88 g comestibles. https://www.fodmapeveryday.com/ingredients/mandarins/,2026-12-22
+nectarina,Nectarina,,Nectarine,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+nispero,Níspero,,Loquat,fruta-verdura,depende,sin analizar: probar poca cantidad,—,fructosa,,monash;web,https://alittlebityummy.com/blog/fruit-that-contains-no-fodmaps-whats-the-story/,2026-12-22
+okra,Okra,quingombó,Okra,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+papaya,Papaya,,Papaya,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+pasas,Pasas,uvas pasas,Raisins,fruta-verdura,ambar,13 g (1 cucharada),"2 cucharadas, alto",fructanos,rojo,pdf-dvd;monash,Hay un análisis nuevo que daría solo 4 g; sin confirmar. https://casadesante.com/blogs/low-fodmap-life/are-raisins-low-fodmap,2026-12-22
+patata-blanca,Patata blanca,patata,Potato (white),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+pepino,Pepino,,Cucumber (all),fruta-verdura,verde,75 g,sin límite ámbar conocido,ninguno,ambar,pdf-dvd;monash,El PDF lo pone en ámbar; Monash no le encuentra límite. https://monashfodmap.com/blog/low-fodmap-shopping-list/,2026-12-22
+pera,Pera,,Pears,fruta-verdura,rojo,~4-6 g,cualquier ración real es alta,fructosa;sorbitol,rojo,pdf-dvd;monash,https://www.eastewart.com/digestive-health/low-fodmap-fruits/,2026-12-22
+pimiento-piquillo,Pimiento del piquillo,piquillos,Piquillo peppers,fruta-verdura,ambar,1-2 piquillos (~43 g),raciones mayores,fructosa,,monash;web,Mira que el bote no lleve ajo. https://www.fodmapeveryday.com/?p=35209,2026-12-22
+pimiento-rojo-amarillo-o-naranja,"Pimiento rojo, amarillo o naranja",pimiento rojo; pimiento amarillo,"Bell pepper (red, yellow, orange)",fruta-verdura,ambar,43 g,moderado 57 g; alto 75 g,fructosa,rojo,pdf-dvd;monash,El PDF lo pone en rojo; Monash da 43 g bajo (revisión de 2024). https://www.karlijnskitchen.com/?p=31156,2026-12-22
+pimiento-verde,Pimiento verde,,Bell pepper (green),fruta-verdura,ambar,75 g (antes 52 g),raciones mayores,sorbitol;fructanos,ambar,pdf-dvd;monash,https://www.karlijnskitchen.com/?p=31156,2026-12-22
+pina,Piña,,Pineapple,fruta-verdura,verde,"140 g (1 taza); en lata en su jugo, 106 g",moderado ~200 g,fructanos,ambar,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/is-pineapple-low-fodmap,2026-12-22
+pitaya,Pitaya,fruta del dragón,Dragon fruit,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+platano-maduro,Plátano maduro,banana madura,Bananas (ripe),fruta-verdura,ambar,1/3 de plátano (~35 g),más de 1/3,fructanos,rojo,pdf-dvd;monash,El PDF lo pone en rojo. Monash da 1/3 de plátano maduro como bajo. https://healthylife.com.au/learn/bananas-low-fodmap,2026-12-22
+platano-verde,Plátano verde (poco maduro),banana verde,Banana (green),fruta-verdura,ambar,1 mediano firme (~100 g),plátano grande poco maduro,fructanos,ambar,pdf-dvd;monash,Monash lo volvió a analizar: el plátano firme es bajo en 1 unidad mediana. El maduro solo 1/3. https://www.monashfodmap.com/blog/update-bananas-re-tested/,2026-12-22
+pomelo,Pomelo,,Grapefruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+puerro,Puerro,,Leeks,fruta-verdura,ambar,parte verde 75 g; parte blanca 14 g (~2 cucharadas),parte verde máx. ~82 g,fructanos,rojo,pdf-dvd;monash,El PDF lo pone en rojo sin distinguir partes. Para la parte blanca otra fuente da 47 g. https://www.fodmapeveryday.com/ingredients/leeks,2026-12-22
+rabano,Rábano,,Radish,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+remolacha-en-conserva,Remolacha en conserva,,Beetroot (canned),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+remolacha-encurtida,Remolacha encurtida,,Beetroot (pickled),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+rucula,Rúcula,,Arugula,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+ruibarbo,Ruibarbo,,Rhubarb,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+sandia,Sandía,,Watermelon,fruta-verdura,rojo,15 g,una ración normal (~150 g) es alta,fructosa;manitol;fructanos,rojo,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/is-watermelon-low-fodmap,2026-12-22
+seta-de-ostra,Seta de ostra,gírgola; pleurotus,Mushrooms (only oyster),fruta-verdura,verde,75 g (1 taza),sin límite conocido,manitol,verde,pdf-dvd;monash,https://casadesante.com/blogs/low-fodmap-life/are-mushrooms-low-fodmap,2026-12-22
+setas-y-champinones,Setas y champiñones (excepto seta de ostra),champiñón; setas,Mushrooms (all but oyster),fruta-verdura,rojo,champiñón fresco: sin ración baja útil,alto ya a ½ taza,manitol,rojo,pdf-dvd;monash,"El champiñón en lata escurrido sería bajo en 40-75 g, pero las fuentes no coinciden. https://casadesante.com/blogs/low-fodmap-life/are-mushrooms-low-fodmap",2026-12-22
+tallos-brocoli,Tallos de brócoli,tronco de brócoli,Broccoli stalks,fruta-verdura,ambar,42-45 g,moderado 57 g; alto 75 g,fructosa,,monash,La fructosa se concentra en el tallo. https://www.fodmapeveryday.com/ingredients/broccoli,2026-12-22
+tomate,Tomate (todos),tomate cherry,Tomatoes (all),fruta-verdura,ambar,65 g (½ tomate),moderado 75 g,fructosa,ambar,pdf-dvd;monash,Monash bajó la ración en su revisión de la fructosa de 2024. Tomate cherry y de lata en fichas aparte. https://www.fodmapeveryday.com/?p=1264,2026-12-22
+tomate-cherry,Tomate cherry,cherry,Cherry tomatoes,fruta-verdura,ambar,45 g (3 tomates),moderado 60 g (4 tomates),fructosa,,monash,Antes se daban 75 g. https://www.fodmapeveryday.com/?p=1264,2026-12-22
+tomate-en-lata,Tomate en lata / triturado,tomate triturado; tomate natural en conserva,Canned tomatoes,fruta-verdura,ambar,100 g (½ taza),moderado ~115-132 g,fructosa,,monash,Que no lleve cebolla ni ajo. https://blog.katescarlata.com/2016/04/12/tomatoes-low-fodmap-diet/,2026-12-22
+uvas,Uvas,uva,Grapes,fruta-verdura,ambar,uva blanca 26 g (revisión de 2024),uva blanca moderada a 48 g (dato de 2021),fructosa;fructanos,rojo,pdf-dvd;monash,Para la uva tinta las fuentes discrepan: 28 g (2021) o 150 g (2024). https://www.fodmapeveryday.com/are-grapes-low-fodmap/,2026-12-22
+zanahoria,Zanahoria,,Carrots,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+bebida-de-almendra,Bebida de almendra,leche de almendra,Almond milk,lacteos,verde,250 ml,raciones grandes (GOS),gos,verde,pdf-dvd;monash,Elige la que no lleve inulina ni sirope de agave. https://monashfodmap.com/blog/milk-alternatives,2026-12-22
+bebida-de-arroz,Bebida de arroz,leche de arroz,Rice milk,lacteos,ambar,"~200 ml (algunas marcas, 125 ml)",,fructanos,verde,pdf-dvd;monash,El PDF la pone en verde. https://monashfodmap.com/blog/milk-alternatives,2026-12-22
+bebida-de-avena,Bebida de avena,leche de avena,Oat milk,lacteos,ambar,104-140 ml (según el país),alto 250 ml,gos;fructanos,ambar,pdf-dvd;monash,Depende de la marca. https://monashfodmap.com/blog/dairy-alternatives-beverage-and-yoghurt-low-fodmap-options,2026-12-22
+bebida-de-canamo,Bebida de cáñamo,,Hemp milk,lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+bebida-de-soja,Bebida de soja,,Soy milk (made of soy protein) / Soy milk (made of soy beans),lacteos,rojo,solo la de proteína de soja aislada: 250 ml,,gos,depende,pdf-dvd;monash,"En España casi todas se hacen con «habas de soja», que son rojas. Solo es apta si pone «proteína de soja aislada». https://monashfodmap.com/blog/dairy-alternatives-beverage-and-yoghurt-low-fodmap-options El PDF la pone en ámbar si es de proteína de soja y en rojo si es de haba de soja.",2026-12-22
+kefir,Kéfir,,Kefir,lacteos,rojo,1 cucharada (~15 g),raciones mayores,lactosa,,monash;web,"El kéfir sin lactosa probablemente sea apto, pero no está confirmado. https://casadesante.com/blogs/low-fodmap-life/is-kefir-a-low-fodmap-beverage",2026-12-22
+leche-de-cabra,Leche de cabra,,Goat milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+leche-de-coco-en-lata,Leche de coco en lata,,Coconut milk (canned/tinned),lacteos,ambar,60 g; bebida de coco UHT 180 ml,bebida de coco alta a 250 ml,sorbitol,ambar,pdf-dvd;monash,https://www.fodmapeveryday.com/is-coconut-low-fodmap/,2026-12-22
+leche-de-oveja,Leche de oveja,,Sheep's milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+leche-de-vaca,Leche de vaca,leche,Cow milk,lacteos,rojo,~1 cucharada (Monash); 50 ml según Arla,"moderado ¼ de taza (~60 ml); 1 taza, alto",lactosa,rojo,pdf-dvd;monash,https://rachelpaulsfood.com/dr-rachels-fodmap-facts-low-fodmap-milk-options/,2026-12-22
+leche-de-vaca-sin-lactosa,Leche de vaca sin lactosa,leche sin lactosa,Cow's milk (lactose-free),lacteos,verde,250 ml o más,sin límite,ninguno,verde,pdf-dvd;monash,https://www.alittlebityummy.com/blog/low-fodmap-milk-options/,2026-12-22
+mozzarella,Mozzarella,,Mozzarella,lacteos,ambar,40 g (las fuentes discrepan),una fuente: lactosa moderada a 40 g; otra: baja hasta 630 g,lactosa,,monash,https://georgeats.com/posts/resources/is-mozzarella-low-fodmap/,2026-12-22
+proteina-whey-aislada,Proteína whey aislada (WPI),whey isolate; proteína en polvo; isolate,Whey protein isolate,lacteos,verde,1 cacito normal sin aditivos,varios cacitos: la lactosa se acumula,lactosa,,monash,"Menos de 1 g de lactosa por ración. Revisa que no lleve inulina, polioles ni otros edulcorantes. https://monashfodmap.com:443/blog/protein-powders-and-ibs",2026-12-22
+proteina-whey-concentrada,Proteína whey concentrada (WPC),whey; proteína de suero; evowhey; proteína en polvo,Whey protein concentrate,lacteos,depende,dudosa,"hasta ~3,5 g de lactosa por ración",lactosa,,monash,En general se desaconseja en la fase de eliminación. La HSN Evowhey es concentrada. https://monashfodmap.com:443/blog/protein-powders-and-ibs,2026-12-22
+queso-cottage,Queso cottage,requesón,Cottage cheese,lacteos,ambar,40 g (~2 cucharadas),raciones mayores,lactosa,rojo,pdf-dvd;monash,El PDF lo pone en rojo; Monash da 40 g bajo. https://www.fodmapeveryday.com/is-cheese-low-fodmap/,2026-12-22
+queso-cremoso-blando,Queso cremoso / blando,queso crema; queso fresco; queso de untar,Cheese (cream/soft),lacteos,ambar,"queso crema: 40 g (2 cucharadas); otra fuente, 20 g",raciones mayores,lactosa,rojo,pdf-dvd;monash,El PDF lo pone en rojo. Ver también ricotta y queso fresco. https://www.fodmapeveryday.com/is-cheese-low-fodmap/,2026-12-22
+queso-curado-duro,Queso curado / duro,queso curado; cheddar; parmesano; manchego curado; manchego semicurado; edam; gouda; emmental,Cheese (firm/hard),lacteos,verde,40 g (hay datos de hasta 500 g),—,lactosa,verde,pdf-dvd;monash,"Solo trazas de lactosa: cheddar, parmesano, manchego curado. https://www.fodmapeveryday.com/is-cheese-low-fodmap/",2026-12-22
+queso-de-cabra,Queso de cabra (rulo / curado),rulo de cabra; queso cabra,Goat cheese,lacteos,verde,40 g,—,lactosa,,monash;web,El curado es más seguro que el fresco. https://www.fodmapeveryday.com/is-cheese-low-fodmap/,2026-12-22
+queso-feta,Queso feta,feta,Feta,lacteos,verde,40 g,bajo hasta ~500 g,lactosa,,monash,Solo trazas; depende de la marca. https://www.fodmapeveryday.com/is-cheese-low-fodmap/,2026-12-22
+queso-fresco-burgos,Queso fresco de Burgos,queso de burgos; queso fresco; queso batido,Fresh Burgos cheese,lacteos,ambar,~40 g (el sin lactosa es verde),raciones mayores,lactosa,,monash;web,"Criterio de quesos frescos parecidos (cottage, ricotta). https://www.fodmapeveryday.com/is-cheese-low-fodmap/",2026-12-22
+requeson,Requesón,,Requesón,lacteos,ambar,40 g (unas 3 cucharadas),moderado a 120 g (dato de ricotta),lactosa,,monash;web,https://www.fodmapeveryday.com/is-cheese-low-fodmap/,2026-12-22
+ricotta,Ricotta,requesón italiano,Ricotta,lacteos,ambar,40 g,moderado 120 g; alto 200 g,lactosa,,monash,https://www.fodmapeveryday.com/is-cheese-low-fodmap/,2026-12-22
+yogur-griego,Yogur griego,,Greek yogurt,lacteos,rojo,~23 g,raciones mayores,lactosa,,monash,Los colados tienen algo menos de lactosa; depende de la marca. https://www.gourmendfoods.com/blogs/learn/is-yogurt-low-fodmap,2026-12-22
+yogur-natural,Yogur natural (con lactosa),yogur; yogur danone,"Yogurt, regular",lacteos,rojo,prácticamente nada,un yogur (~125-170 g) ya es alto,lactosa,,monash,Alternativa: yogur sin lactosa. https://www.fodmapeveryday.com/lactose-dairy-low-fodmap-diet/,2026-12-22
+yogur-sin-lactosa,Yogur sin lactosa,,Yogurt (lactose-free),lacteos,verde,170 g (hay datos de hasta 500 g),sin límite conocido,ninguno,verde,pdf-dvd;monash,https://www.fodmapeveryday.com/lactose-free-yogurt-and-the-low-fodmap-diet/,2026-12-22
+caldo-de-brick,Caldo de brick o pastilla,caldo de pollo; caldo de verduras; avecrem; pastilla de caldo,Stock,platos-productos,rojo,—,—,fructanos,,monash;web,Casi todos llevan cebolla y puerro. Mejor caldo casero o uno sin cebolla ni ajo. https://gourmendfoods.com/blogs/learn/low-fodmap-broth,2026-12-22
+chorizo,Chorizo,sobrasada; morcilla,Chorizo,platos-productos,rojo,como mucho una loncha suelta,—,fructanos,,monash;web,El chorizo español casi siempre lleva ajo. La dextrosa es apta. https://biologyinsights.com/is-chorizo-low-fodmap-it-depends-on-the-type/,2026-12-22
+cocido-legumbres-caseras,"Cocido, potaje y lentejas guisadas",cocido; potaje; fabada; lentejas guisadas; garbanzos guisados,Spanish legume stew,platos-productos,rojo,—,—,gos;fructanos,,monash;web,"Llevan legumbre seca cocida en casa, más cebolla, ajo, chorizo o morcilla. https://monashfodmap.com:443/blog/including-legumes-on-low-fodmap-diet",2026-12-22
+gazpacho-salmorejo,Gazpacho / salmorejo,gazpacho; salmorejo,Gazpacho,platos-productos,rojo,comercial: nada,casero sin ajo ni cebolla y con pan sin gluten: un vaso pequeño,fructanos;fructosa,,monash;web,https://casadesante.com/blogs/low-fodmap-meal-plans-low-fodmap-recipes/a-cool-taste-of-southern-spain-low-fodmap-salmorejo-recipe,2026-12-22
+mejillones-escabeche,Mejillones en escabeche,mejillones; berberechos,Mussels in escabeche,platos-productos,depende,1 lata si no lleva ajo ni cebolla,—,fructanos,,monash;web,Al natural son aptos (proteína animal). El escabeche a veces lleva ajo. https://www.saludigestivo.es/wp-content/uploads/2020/02/Dieta-baja-en-FODMAP-mes-saludigestivo.pdf,2026-12-22
+paella,Paella,arroz con pollo; arroz a banda,Paella,platos-productos,depende,según los ingredientes,—,fructanos;gos,,monash;web,"El arroz, el pollo, el conejo y el marisco son aptos. El garrofó solo hasta unos 39 g. El sofrito, el fumet y el caldo comercial suelen llevar ajo y cebolla. https://georgeats.com/recipes/low-fodmap-beans/",2026-12-22
+pavo-fiambre,Pechuga de pavo o pollo en fiambre,fiambre de pavo; pechuga de pavo; fiambre de pollo; lonchas de pavo; york; jamón cocido,Turkey/chicken cold cuts,platos-productos,depende,50-75 g si la etiqueta está limpia,—,lactosa;fructanos,,monash;web,"Mejor con más del 90 % de carne. Evita los que lleven fibra de achicoria, inulina, cebolla o proteína de leguminosas. https://www.saludigestivo.es/wp-content/uploads/2020/02/Dieta-baja-en-FODMAP-mes-saludigestivo.pdf",2026-12-22
+salchichas-frankfurt,Salchichas Frankfurt,salchichas; frankfurt; hot dog,Frankfurters,platos-productos,depende,según etiqueta,—,fructanos,,monash;web,"Suelen llevar especias y aromas sin detallar, que pueden ser ajo o cebolla. https://www.mp.pl/manualmibe/para-pacientes/print?id=302350",2026-12-22
+salchichon-fuet,Salchichón / fuet,fuet; salchichón; lomo embuchado,Spanish dry sausage,platos-productos,depende,2-4 lonchas si no lleva ajo,—,fructanos;lactosa,,monash;web,Mira si pone «ajo» o «aromas». Muchos solo llevan pimienta. https://www.fodmapeveryday.com/low-fodmap-charcuterie-cheese-boards/,2026-12-22
+tortilla-de-patatas,Tortilla de patatas,tortilla española,Spanish omelette,platos-productos,depende,"sin cebolla: libre (patata, huevo y aceite)",con cebolla: rojo,fructanos,,monash;web,Se puede usar la parte verde de la cebolleta. https://www.saludigestivo.es/wp-content/uploads/2020/02/Dieta-baja-en-FODMAP-mes-saludigestivo.pdf,2026-12-22
+turron,Turrón,,Turrón,platos-productos,ambar,porción pequeña (~10-15 g),raciones mayores,gos;fructosa,,monash;web,Estimación a partir de las raciones de almendra y miel. El de chocolate sin miel es más seguro. https://www.karlijnskitchen.com/?p=38906,2026-12-22
+aceite-infusionado-con-ajo-o-cebolla,Aceite infusionado con ajo o cebolla,aceite de ajo,Garlic-infused and onion-infused oils,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,Conserva el sabor sin los FODMAP,2026-12-22
+ajo-en-polvo-y-cebolla-en,Ajo en polvo y cebolla en polvo,,Garlic & onion powders,proteinas-grasas-especias,rojo,,,,rojo,pdf-dvd,,2026-12-22
+atun-en-lata,Atún en lata (aceite o natural),atún; bonito en lata; atún claro,Canned tuna,proteinas-grasas-especias,verde,libre,—,ninguno,,monash;web,Comprueba que no lleve caldo vegetal. Fuente secundaria; regla general de proteína animal. https://ntro.it.com/are-canned-fish-low-in-fodmap,2026-12-22
+cebollino,Cebollino,,Chives,proteinas-grasas-especias,verde,ración generosa (sin cifra en gramos),—,fructanos,,monash,Sustituye a la cebolla para dar sabor. https://monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions,2026-12-22
+grasas-y-aceites,"Grasas y aceites (mantequilla, aguacate, coco, oliva, cacahuete)",aceite; aceite de oliva; aceite de aguacate; aceite de coco,All fats & oils,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,,2026-12-22
+hierbas-y-especias,Hierbas y especias (frescas y secas),especias; hierbas; orégano; pimentón; comino,All herbs & spices (fresh & dried),proteinas-grasas-especias,verde,,,,verde,pdf-dvd,"Excepto ajo y cebolla en polvo. Las especias puras (pimentón, comino, orégano) son aptas; ojo con las mezclas («sazonador», «especias para pollo»).",2026-12-22
+huevos,Huevos,huevo; tortilla francesa; claras,Eggs,proteinas-grasas-especias,verde,libre,—,ninguno,,monash,No tienen hidratos de carbono. https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods,2026-12-22
+jamon-serrano,Jamón serrano / ibérico,jamón; jamón ibérico; paleta,Cured ham,proteinas-grasas-especias,verde,ración normal (40-50 g),—,ninguno,,monash;web,"Solo cerdo y sal. La dextrosa, el azúcar y los nitritos que pueda llevar son aptos. https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrs3fileadmin/user_upload/exploraciones/digestivo/inf_dieta_sii_nice_0719.pdf",2026-12-22
+proteinas-animales,"Proteínas animales (carne, pescado, huevo)",carne; pollo; pescado; huevo; ternera; atún; cerdo; pavo,All animal proteins,proteinas-grasas-especias,verde,libre,—,ninguno,verde,pdf-dvd;monash,"Sin rebozar, sin marinadas con ajo o cebolla, sin miel. https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods",2026-12-22
+sardinas-lata,Sardinas / caballa en lata,sardinas; caballa; melva,Canned sardines,proteinas-grasas-especias,verde,ración normal,—,ninguno,,monash;web,Ojo con las que vienen en salsa de tomate con cebolla.,2026-12-22
