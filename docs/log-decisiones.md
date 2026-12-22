@@ -121,3 +121,13 @@ Ysst pasó a mano las comidas de septiembre y octubre que tenía en una libreta 
 - **Alimentos nuevos:** si Ysst pregunta por uno que no está, se investiga (Monash → FODMAP Friendly → dietistas o hospitales que los citan) y se da de alta en la misma sesión.
 - **Investigación:** la de los subagentes está en `fodmap/investigacion/` y el resumen práctico en `fodmap/README.md`.
 - **Skill:** `consulta-fodmap`.
+
+### Reintroducción (22/12/2026)
+
+- Ysst planteaba seguir con la eliminación «hasta 7 días seguidos sin ninguna molestia». La investigación (`fodmap/investigacion/reintroduccion.md`) lo desaconseja como regla de salida: no tiene tope ni regla de parada.
+- Criterio propuesto:
+  - Al menos 2 semanas y como máximo 6 (del 05/01 al 02/02/2027).
+  - Se pasa a reintroducir con «alivio adecuado» 2 semanas seguidas, o con una bajada de 50 puntos o más en el IBS-SSS.
+  - Antes de cada prueba, 3 días con síntomas mínimos (no cero).
+  - Sin mejora a las 4-6 semanas: parar y pedir cita médica.
+- La tabla de la captura «Re-Challenge Schedule» (Martin 2015) tiene la estructura correcta, pero varios alimentos y dosis están desfasados. Se propone otra tabla con los alimentos de Monash 2025: alubia pinta, espárrago, ajo, cebolla, apio y albaricoque. Lactosa y trigo quedan como pruebas opcionales.

@@ -13,6 +13,8 @@ Desde el 22/12/2026 Ysst prueba una dieta baja en FODMAP. El registro de comidas
 | `investigacion/fases-y-evidencia.md` | Resumen de las 3 fases con protocolo de reintroducción, reglas prácticas y riesgos |
 | `investigacion/raciones-monash.md` | Método de las raciones de la tabla, discrepancias con el PDF y filas dudosas |
 | `investigacion/alimentos-espana.md` | Productos españoles, vocabulario de etiquetas (E-números) y productos certificados |
+| `investigacion/reintroduccion.md` | **Cuándo terminar la eliminación y cómo reintroducir**: criterio recomendado, protocolo, tabla de pruebas para Ysst, calendario, diario de síntomas y análisis de la captura «Re-Challenge Schedule» |
+| `fuentes/captura-re-challenge-schedule.png` | Captura que mandó Ysst (calendario de reintroducción basado en Martin 2015) |
 
 ## Cómo se consulta
 
@@ -52,7 +54,7 @@ Son hidratos de carbono de cadena corta que el intestino delgado absorbe mal. At
 
 ## Las tres fases (Monash)
 
-1. **Eliminación: 2 a 6 semanas.** Se cambian los alimentos altos por alternativas bajas. Si en 4-6 semanas no hay mejoría, se para: la dieta no está funcionando.
+1. **Eliminación: 2 a 6 semanas** (Ysst empezó el 22/12/2026; tope el 02/02/2027; criterio de salida en `investigacion/reintroduccion.md`). Se cambian los alimentos altos por alternativas bajas. Si en 4-6 semanas no hay mejoría, se para: la dieta no está funcionando.
 2. **Reintroducción: 8 a 12 semanas.**
    - Se prueba un subgrupo cada vez, con un solo alimento, en 3 días de dosis creciente (¼, ½ y la ración entera).
    - Entre pruebas se descansan 2-3 días.
