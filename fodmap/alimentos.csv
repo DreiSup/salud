@@ -1,0 +1,225 @@
+id,alimento,alias,nombre_en,categoria,estado,racion_baja,limite_alto,fodmaps,estado_pdf,fuente,notas,actualizado
+rucula,Rúcula,,Arugula,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+berza-col-forrajera,Berza / col forrajera,,Collard greens,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+mini-mazorca-de-maiz-en-conserva,Mini mazorca de maíz en conserva,maíz baby,Baby corn (canned),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+brotes-de-bambu-en-conserva,Brotes de bambú en conserva,,Bamboo shoots (canned),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+brotes-de-soja,Brotes de soja,germinados de soja,Beansprouts,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+remolacha-encurtida,Remolacha encurtida,,Beetroot (pickled),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+arandanos,Arándanos,arándano azul,Blueberries,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+zanahoria,Zanahoria,,Carrots,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+acelgas,Acelgas,,Chard,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+guindilla-verde,Guindilla verde,chile verde,Chilli (green),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+clementina,Clementina,,Clementine,fruta-verdura,verde,,,,verde,pdf-dvd,El PDF pone clementina en verde y naranjas/mandarinas en moderación,2026-12-22
+pitaya,Pitaya,fruta del dragón,Dragon fruit,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+guayaba-madura,Guayaba madura,,Guava (ripe),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+lechuga-iceberg,Lechuga iceberg,,Iceberg lettuce,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+calabaza-kabocha,Calabaza kabocha,calabaza japonesa,Kabocha squash,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+kale,Kale,col rizada,Kale,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+seta-de-ostra,Seta de ostra,gírgola; pleurotus,Mushrooms (only oyster),fruta-verdura,verde,,,,verde,pdf-dvd,Solo la seta de ostra; el resto de setas y champiñones son rojo,2026-12-22
+aceitunas,Aceitunas,olivas,Olives,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+papaya,Papaya,,Papaya,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+chirivia,Chirivía,,Parsnip,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+patata-blanca,Patata blanca,patata,Potato (white),fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+rabano,Rábano,,Radish,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+ruibarbo,Ruibarbo,,Rhubarb,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+lechuga-romana,Lechuga romana,,Romaine lettuce,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+alga-nori,Alga / nori,algas,Seaweed/nori,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+espirulina,Espirulina,,Spirulina,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+carambola,Carambola,,Starfruit,fruta-verdura,verde,,,,verde,pdf-dvd,,2026-12-22
+alfalfa,Alfalfa (germinados),,Alfalfa,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+platano-verde,Plátano verde (poco maduro),banana verde,Banana (green),fruta-verdura,ambar,,,,ambar,pdf-dvd,El maduro es rojo,2026-12-22
+remolacha-en-conserva,Remolacha en conserva,,Beetroot (canned),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pimiento-verde,Pimiento verde,,Bell pepper (green),fruta-verdura,ambar,,,,ambar,pdf-dvd,"Los rojos, amarillos y naranjas están en rojo en el PDF",2026-12-22
+brocoli,Brócoli (cabezas),brécol,Broccoli (heads preferred),fruta-verdura,ambar,,,,ambar,pdf-dvd,Mejor las cabezas que los tallos,2026-12-22
+calabaza-violin-cacahuete,Calabaza violín / cacahuete,calabaza butternut,Butternut squash,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+lechuga-mantecosa-trocadero,Lechuga mantecosa / trocadero,lechuga trocadero,Butter lettuce,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+melon-cantalupo,Melón cantalupo,,Cantaloupe,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+maiz,Maíz,maíz dulce; mazorca,Corn,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+col-repollo,Col / repollo,repollo; col,Cabbage,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+arandano-rojo-fresco,Arándano rojo fresco,,Cranberries (fresh),fruta-verdura,ambar,,,,ambar,pdf-dvd,Los secos son rojo,2026-12-22
+pepino,Pepino,,Cucumber (all),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+berenjena,Berenjena,,Eggplant,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+hojas-de-hinojo,Hojas de hinojo,,Fennel leaves,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pomelo,Pomelo,,Grapefruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+judias-verdes,Judías verdes,vainas,Green beans,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+melon-honeydew-melon-blanco,Melón honeydew / melón blanco,melón,Honeydew,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+jicama,Jícama,,Jicama,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+kiwi,Kiwi,,Kiwi fruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+limon-y-lima,Limón y lima,limón; lima,Lemons & limes,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+okra,Okra,quingombó,Okra,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+naranja-y-mandarina,Naranja y mandarina,naranja; mandarina,Oranges/Mandarins,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+calabaza-en-conserva,Calabaza en conserva,calabaza,Pumpkin (canned),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+maracuya,Maracuyá,fruta de la pasión,Passion fruit,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pina,Piña,,Pineapple,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+frambuesas,Frambuesas,frambuesa,Raspberries,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+cebolleta,Cebolleta (solo parte verde),cebolla tierna parte verde,Scallions (green tops),fruta-verdura,ambar,,,,ambar,pdf-dvd,Solo la parte verde,2026-12-22
+espinacas,Espinacas,espinaca,Spinach,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+calabaza-amarilla-espagueti,Calabaza amarilla / espagueti,,"Squash (yellow, spaghetti)",fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+boniato,Boniato,batata,Sweet potato,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+fresas,Fresas,fresa,Strawberries,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+tomate,Tomate (todos),tomate cherry,Tomatoes (all),fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+nabo,Nabo,,Turnip,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+name,Ñame,,Yam,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+calabacin,Calabacín,,Zucchini,fruta-verdura,ambar,,,,ambar,pdf-dvd,,2026-12-22
+manzana,Manzana,,Apples,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+albaricoque,Albaricoque,,Apricot,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+esparragos,Espárragos,espárrago,Asparagus,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alcachofa,Alcachofa,alcachofas,Artichokes,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+aguacate,Aguacate,,Avocado,fruta-verdura,rojo,,,,rojo,pdf-dvd,El PDF lo pone en rojo; en la sección de grasas dice que el aceite de aguacate sí es bajo,2026-12-22
+platano-maduro,Plátano maduro,banana madura,Bananas (ripe),fruta-verdura,rojo,,,,rojo,pdf-dvd,El verde es ámbar,2026-12-22
+pimiento-rojo-amarillo-o-naranja,"Pimiento rojo, amarillo o naranja",pimiento rojo; pimiento amarillo,"Bell pepper (red, yellow, orange)",fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+moras,Moras,,Blackberries,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+coliflor,Coliflor,,Cauliflower,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+apio,Apio,,Celery,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cerezas,Cerezas,cereza,Cherries,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+arandano-rojo-seco,Arándano rojo seco,,Cranberries (dried),fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+uvas,Uvas,uva,Grapes,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+ajo,Ajo,ajo en polvo,Garlic,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+puerro,Puerro,,Leeks,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+mango,Mango,,Mango,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+setas-y-champinones,Setas y champiñones (excepto seta de ostra),champiñón; setas,Mushrooms (all but oyster),fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+nectarina,Nectarina,,Nectarine,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cebolla,Cebolla,cebolla en polvo,Onion,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+melocoton,Melocotón,durazno,Peaches,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pera,Pera,,Pears,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+guisantes,Guisantes,guisante,Peas,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+ciruela,Ciruela,,Plums,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pasas,Pasas,uvas pasas,Raisins,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+sandia,Sandía,,Watermelon,fruta-verdura,rojo,,,,rojo,pdf-dvd,,2026-12-22
+bebida-de-almendra,Bebida de almendra,leche de almendra,Almond milk,lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
+queso-curado-duro,Queso curado / duro,queso curado; cheddar; parmesano; manchego curado,Cheese (firm/hard),lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
+leche-de-vaca-sin-lactosa,Leche de vaca sin lactosa,leche sin lactosa,Cow's milk (lactose-free),lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
+yogur-sin-lactosa,Yogur sin lactosa,,Yogurt (lactose-free),lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
+bebida-de-arroz,Bebida de arroz,leche de arroz,Rice milk,lacteos,verde,,,,verde,pdf-dvd,,2026-12-22
+bebida-de-canamo,Bebida de cáñamo,,Hemp milk,lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+bebida-de-avena,Bebida de avena,leche de avena,Oat milk,lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+leche-de-coco-en-lata,Leche de coco en lata,,Coconut milk (canned/tinned),lacteos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+bebida-de-soja,Bebida de soja (de proteína de soja),,Soy milk (made of soy protein) / Soy milk (made of soy beans),lacteos,ambar,,,,ambar,pdf-dvd,La hecha con haba de soja entera es rojo,2026-12-22
+queso-cremoso-blando,Queso cremoso / blando,queso crema; queso fresco; queso de untar,Cheese (cream/soft),lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+queso-cottage,Queso cottage,requesón,Cottage cheese,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+leche-de-vaca,Leche de vaca,leche,Cow milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+leche-de-cabra,Leche de cabra,,Goat milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+leche-de-oveja,Leche de oveja,,Sheep's milk,lacteos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+arrurruz,Arrurruz,,Arrowroot,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+harina-de-trigo-sarraceno,Harina de trigo sarraceno,alforfón; trigo sarraceno,Buckwheat flour (groats),cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+copos-de-maiz,Copos de maíz,corn flakes,Corn flakes,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+harina-de-maiz,Harina de maíz,maicena,Corn/maize flour,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+tortillas-de-maiz,Tortillas de maíz,,Corn tortillas,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+nueces-de-macadamia,Nueces de macadamia,macadamia,Macadamia nuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+polenta,Polenta,mamaliga,Polenta,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+quinoa,Quinoa,quinua,Quinoa (all),cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+cacahuetes,Cacahuetes,cacahuete; maní,Peanuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+pinones,Piñones,,Pine nuts,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+semillas-de-amapola,Semillas de amapola,,Poppy seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+pipas-de-calabaza,Pipas de calabaza,semillas de calabaza,Pumpkin seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+arroz,Arroz (todos),arroz,Rice (all types),cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+pipas-de-girasol,Pipas de girasol,semillas de girasol,Sunflower seeds,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+harina-de-tapioca,Harina de tapioca,tapioca,Tapioca flour,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+teff,Teff,,Teff,cereales-legumbres-frutos-secos,verde,,,,verde,pdf-dvd,,2026-12-22
+almendras,Almendras,almendra,Almonds,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+harina-de-almendra,Harina de almendra,,Almond flour,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+nueces-de-brasil,Nueces de Brasil,,Brazil nuts,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pan-sin-gluten,Pan sin gluten (de harinas permitidas),pan sin gluten,Bread (made from approved gluten-free flours),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pan-de-masa-madre-autentica,Pan de masa madre auténtica (sin levadura),masa madre,"Bread (true sourdough, no yeast)",cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+semillas-de-chia,Semillas de chía,chía,Chia seeds,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+coco-rallado,Coco rallado,coco,Coconut (shredded),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+garbanzos-en-conserva-y-aclarados,Garbanzos en conserva y aclarados,garbanzos,Chickpeas (canned & rinsed),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,Los garbanzos cocidos en casa / secos no se mencionan,2026-12-22
+edamame,Edamame,,Edamame,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+linaza,Linaza,semillas de lino,Flaxseed,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+lentejas-en-conserva-y-aclaradas,Lentejas en conserva y aclaradas,lentejas,Lentils (canned & rinsed),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+copos-de-avena,Copos de avena,avena,Oats (rolled),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+pasta-sin-gluten,Pasta sin gluten (de harinas permitidas),pasta de maíz; pasta de arroz,Pasta/noodles (made from approved gluten-free flours),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+nueces-pecanas,Nueces pecanas,pecanas,Pecans,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+arroz-inflado,Arroz inflado (Rice Krispies),,Rice krispies (rice puffs),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+tempeh,Tempeh,,Tempeh,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+tofu-firme,Tofu firme,tofu,Tofu (firm),cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,El sedoso es rojo,2026-12-22
+nueces,Nueces,nuez,Walnuts,cereales-legumbres-frutos-secos,ambar,,,,ambar,pdf-dvd,,2026-12-22
+amaranto,Amaranto,,Amaranth,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-cocidas-en-salsa,Alubias cocidas en salsa (baked beans),,Baked beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cebada,Cebada,,Barley,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-garbanzo,Harina de garbanzo,,Besan flour / Chickpea flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-negras,Alubias negras,frijoles negros,Black beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-cannellini,Alubias cannellini,alubias blancas,Cannellini,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+alubias-judias-secas,Alubias / judías secas,alubias; judías,Beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+anacardos,Anacardos,anacardo,Cashews,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cereales-con-trigo-o-fruta-deshidratada,"Cereales con trigo o fruta deshidratada (muesli, granola)",muesli; granola,Cereal (muesli or granola with wheat or dried fruit),cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-coco,Harina de coco,,Coconut flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cuscus,Cuscús,cous cous,Cous cous,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+noquis,Ñoquis,,Gnocchi,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pasta-de-lentejas,Pasta de lentejas,,Lentil pasta,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+fideos-de-trigo-huevo-udon-o,"Fideos de trigo, huevo, udon o ramen",fideos,"Noodles (egg, udon, ramen, wheat)",cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pistachos,Pistachos,pistacho,Pistachios,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-centeno,Harina de centeno,centeno; pan de centeno,Rye flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+semola,Sémola,,Semolina,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+soja-en-grano,Soja en grano,,Soy beans,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-soja,Harina de soja,,Soy flour,cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+tofu-sedoso,Tofu sedoso,,Tofu (silken),cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+harina-de-trigo,"Harina de trigo (pan, pasta, bollería, galletas, magdalenas…)",trigo; pan de trigo; pasta de trigo; tortilla de trigo; galletas; bollería,"Wheat flour (includes bread, pasta, cakes, biscuits, cookies, muffins etc.)",cereales-legumbres-frutos-secos,rojo,,,,rojo,pdf-dvd,,2026-12-22
+mantequilla,Mantequilla,,Butter,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+salsa-barbacoa-ketchup-sin-cebolla-ajo,"Salsa barbacoa / kétchup sin cebolla, ajo en polvo ni JMAF",ketchup; kétchup; barbacoa,BBQ sauce/ketchup (made without onion or garlic powder & HFCS),endulzantes-salsas,verde,,,,verde,pdf-dvd,"Solo si no llevan cebolla, ajo en polvo ni jarabe de glucosa-fructosa",2026-12-22
+sirope-de-arce,Sirope de arce,,Maple Syrup,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+margarina,Margarina,,Margarine,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+mayonesa,Mayonesa,,Mayonnaise,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+mostaza,Mostaza,,Mustard,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+pasta-de-gambas,Pasta de gambas,,Shrimp paste,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+extracto-de-vainilla,Extracto de vainilla,vainilla,Vanilla extract,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+vegemite,Vegemite,,Vegemite,endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+vinagre,"Vinagre (manzana, malta, vino tinto)",vinagre,"Vinegar (apple cider, malt, red wine)",endulzantes-salsas,verde,,,,verde,pdf-dvd,,2026-12-22
+vinagre-balsamico,Vinagre balsámico,,Balsamic vinegar,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+cacao-en-polvo,Cacao en polvo,cacao,Cocoa powder,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+miso,Miso,,Miso,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+salsa-de-soja-de-pescado-y,"Salsa de soja, de pescado y de ostras",salsa de soja,"Soy, fish & oyster sauce",endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+salsa-agridulce,Salsa agridulce,,Sweet/sour sauce,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+edulcorantes,"Edulcorantes (Equal, Stevia, fruta del monje, Splenda)",stevia; sucralosa; aspartamo,"Sweeteners (Equal, Stevia, Monk Fruit, & Splenda)",endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+salsa-worcestershire,Salsa Worcestershire,salsa perrins,Worcestershire sauce,endulzantes-salsas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+agave,Agave,sirope de agave,Agave,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+pasta-de-curry,Pasta de curry,,Curry paste,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+eritritol,Eritritol,E968,Erythritol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+salsa-gravy,Salsa gravy (la mayoría),,Gravy mix (most),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+jarabe-de-maiz-alto-en-fructosa,Jarabe de maíz alto en fructosa (JMAF),jarabe de glucosa-fructosa,High fructose corn syrup (HFCS),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+miel,Miel,,Honey,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+hummus,Hummus,,Hummus,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+mermelada,Mermelada,confitura,Jam,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,El PDF la pone en rojo de forma general,2026-12-22
+maltitol-y-manitol,Maltitol y manitol,E965; E421,Maltitol & mannitol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+melaza,Melaza,,Molasses,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+salsas-para-pasta,Salsas para pasta (la mayoría),tomate frito; salsa de tomate,Pasta sauces (most),endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+sorbitol-y-xilitol,Sorbitol y xilitol,E420; E967,Sorbitol & xylitol,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+tzatziki,Tzatziki,,Tzatziki,endulzantes-salsas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+hierbas-y-especias,Hierbas y especias (frescas y secas),especias; hierbas; orégano; pimentón; comino,All herbs & spices (fresh & dried),proteinas-grasas-especias,verde,,,,verde,pdf-dvd,Excepto ajo en polvo y cebolla en polvo,2026-12-22
+ajo-en-polvo-y-cebolla-en,Ajo en polvo y cebolla en polvo,,Garlic & onion powders,proteinas-grasas-especias,rojo,,,,rojo,pdf-dvd,,2026-12-22
+proteinas-animales,"Proteínas animales (carne, pescado, huevo)",carne; pollo; pescado; huevo; ternera; atún; cerdo; pavo,All animal proteins,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,"Excepto rebozadas o con endulzantes altos en FODMAP, cebolla o ajo en polvo",2026-12-22
+grasas-y-aceites,"Grasas y aceites (mantequilla, aguacate, coco, oliva, cacahuete)",aceite; aceite de oliva; aceite de aguacate; aceite de coco,All fats & oils,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,,2026-12-22
+aceite-infusionado-con-ajo-o-cebolla,Aceite infusionado con ajo o cebolla,aceite de ajo,Garlic-infused and onion-infused oils,proteinas-grasas-especias,verde,,,,verde,pdf-dvd,Conserva el sabor sin los FODMAP,2026-12-22
+nachos-de-maiz,Nachos de maíz,totopos,Corn chips,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
+palomitas,Palomitas,,Popcorn,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
+patatas-fritas-de-bolsa,"Patatas fritas de bolsa (sencillas, con sal)",patatas chips,"Potato chips/crisps (plain, salted)",dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
+pretzels-sin-gluten,Pretzels sin gluten,,Pretzels (made from gluten free flours),dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
+tortitas-de-arroz-crackers-de-arroz,Tortitas de arroz / crackers de arroz / pan crujiente,tortitas de arroz,Rice crackers/cakes/crispbread,dulces-snacks,verde,,,,verde,pdf-dvd,,2026-12-22
+chocolate-negro,Chocolate negro (70 %+),chocolate negro,"Chocolate (dark, 70%+ cocoa ideal)",dulces-snacks,ambar,,,,ambar,pdf-dvd,,2026-12-22
+gelatina,Gelatina,,Jello/jelly/gelatin,dulces-snacks,ambar,,,,ambar,pdf-dvd,,2026-12-22
+bolleria-de-harina-de-trigo,"Bollería de harina de trigo (galletas, bizcochos, pretzels…)",galletas; bizcocho; bollería,Baked goods made from wheat flour,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+chocolate-con-leche-y-blanco,Chocolate con leche y blanco,chocolate con leche; chocolate blanco,Chocolate (milk and white),dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+barritas-de-muesli,Barritas de muesli,,Muesli bars,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+fruta-deshidratada,Fruta deshidratada,orejones; dátiles; higos secos,Dried fruit,dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+snacks-con-cebolla-o-ajo-en,Snacks con cebolla o ajo en polvo,,Chips or snacks (with onion or garlic powder),dulces-snacks,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cafe,Café (sin leche),café solo,Coffee (any without milk),bebidas,verde,,,,verde,pdf-dvd,Con leche normal pasa a depender de la lactosa,2026-12-22
+te-verde-de-menta-jengibre-regaliz,"Té verde, de menta, jengibre, regaliz, rooibos",té verde; menta poleo; rooibos,"Tea (green, peppermint, ginger, licorice, rooibos)",bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+agua,Agua,,Water,bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+refrescos-light-edulcorados,Refrescos light / edulcorados,coca-cola zero; refresco zero,Soda (diet/artificially sweetened),bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+agua-con-gas-soda,Agua con gas / soda,,Sparkling water/soda water,bebidas,verde,,,,verde,pdf-dvd,,2026-12-22
+cerveza,Cerveza,,Beer,bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+chocolate-a-la-taza,"Chocolate a la taza (cacao, no algarroba)",cacao soluble,"Drinking chocolate (cocoa, cacao but not carob)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+zumo-de-arandano-rojo-limon-lima,"Zumo de arándano rojo, limón, lima o naranja",zumo de naranja,"Juice (cranberry, lemon, lime, orange)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+destilados,"Destilados (ginebra, vodka, whisky)",ginebra; vodka; whisky,"Spirits (gin, vodka & whiskey)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+te-negro-chai-diente-de-leon,"Té negro, chai, diente de león, kombucha",té negro; kombucha,"Tea (black, chai, dandelion, kombucha)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+vino,"Vino (tinto, blanco, cava/champán)",vino; cava,"Wine (red, white and champagne)",bebidas,ambar,,,,ambar,pdf-dvd,,2026-12-22
+zumo-de-manzana,Zumo de manzana,,Apple juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+agua-de-coco,Agua de coco,,Coconut water,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+sidra,Sidra (manzana y pera),sidra,Ciders (apple and pear),bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+cocteles,Cócteles,combinados,Cocktails,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+zumo-de-mango,Zumo de mango,,Mango juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+zumo-de-pera,Zumo de pera,,Pear juice,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+ron,Ron,,Rum,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+refrescos-con-jmaf,Refrescos con JMAF,,Sodas with HFCS,bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+te-de-manzanilla-o-hinojo,Té de manzanilla o hinojo,manzanilla; hinojo,"Tea (chamomile, fennel)",bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22
+vino-dulce-de-postre,Vino dulce / de postre,moscatel; vino dulce,Wine (dessert wines),bebidas,rojo,,,,rojo,pdf-dvd,,2026-12-22

@@ -108,3 +108,16 @@ Ysst pasó a mano las comidas de septiembre y octubre que tenía en una libreta 
 - Ysst pide que los alimentos sin etiqueta se den de alta con valores españoles o europeos, no de USDA. Orden: BEDCA → Ciqual (u otra tabla europea) → **avisar a Ysst y esperar** antes de usar USDA, valores de memoria o un estimado.
 - Ciqual va como `tipo: web`, `nombre: ciqual`. Como su web no responde desde la nube, los valores se leen en webs que la citan y se dice así en `texto`.
 - Primer caso: `manzana-verde` pasó de USDA a Ciqual 2025 (13039, manzana con piel). Los alimentos dados de alta antes con USDA se quedan así; están listados en `pendientes.md` por si se quieren cambiar.
+
+---
+
+## 2026-12-22 · Dieta baja en FODMAP; registro de comidas en pausa
+
+- Ysst deja **en pausa** todo lo anterior (registro de comidas y cálculo de macros) para probar una dieta baja en FODMAP. A partir de ahora solo consulta qué puede comer.
+- Base: el PDF «Eat this, not that – FODMAP Food List» de Diet vs Disease (Joe Leech), guardado en `fodmap/fuentes/`. Da tres colores sin raciones.
+- **Tabla consultable:** `fodmap/alimentos.csv`, que se lee y amplía con `scripts/fodmap.py` (`buscar`, `ver`, `alta`, `validar`, `lista`).
+  - Cada fila guarda el veredicto vigente (`estado`) y lo que decía el PDF (`estado_pdf`).
+  - Si Monash da raciones o contradice al PDF, **manda Monash** y la discrepancia se anota.
+- **Alimentos nuevos:** si Ysst pregunta por uno que no está, se investiga (Monash → FODMAP Friendly → dietistas o hospitales que los citan) y se da de alta en la misma sesión.
+- **Investigación:** la de los subagentes está en `fodmap/investigacion/` y el resumen práctico en `fodmap/README.md`.
+- **Skill:** `consulta-fodmap`.
