@@ -114,6 +114,32 @@ Comparados con lo registrado hasta el 7/12/2026 y con la dieta semanal que se pl
 | Té de frutos rojos | ⚪ | Sin analizar: mirar si lleva manzana, achicoria o hibisco con fructosa |
 | Manzanilla | 🔴 | — |
 
+## Cocinar por tandas y congelar (consulta del 22/12/2026)
+
+Ysst cocina el domingo para toda la semana, congela casi todo y descongela cada ración el día antes.
+
+- **FODMAP:** congelar no los aumenta. Una comida baja en FODMAP no pasa a ser alta por guardarla y recalentarla ([FODMAP Everyday](https://www.fodmapeveryday.com/why-leftovers-may-not-always-feel-the-same-to-a-sensitive-gut/)). Cocinar tampoco los reduce de forma fiable.
+- **Almidón resistente:** el arroz, la patata y la pasta cocidos y enfriados forman algo más de almidón resistente ([CSIRO](https://www.csiro.au/en/research/health-medical/nutrition/resistant-starch)).
+  - No es un FODMAP, pero fermenta en el colon.
+  - A algunas personas con intestino sensible les da más gases ([NHS Cambridge](https://cuh.nhs.uk/patient-information/resistant-starch)).
+  - Si las sobras de arroz o patata sientan peor que recién hechas, esta es la sospecha. Se prueba comparando con arroz recién hecho.
+- **Seguridad alimentaria** (sobre todo el arroz, por *Bacillus cereus*):
+  - Enfriar rápido y congelar en cuanto deje de humear, en menos de 1-2 horas.
+  - Descongelar en la nevera, no en la encimera, y comer en las 24 horas siguientes.
+  - Recalentar una sola vez, hasta que humee por dentro.
+  - En nevera, sin congelar, la comida cocinada aguanta 3-4 días; el arroz, mejor 1 día.
+- **Marinadas y salsas:** congelar no cambia nada. Siguen valiendo las reglas de siempre: sin ajo ni cebolla, y con las raciones de la tabla.
+
+## SIBO
+
+Ysst sospecha que puede tener un sobrecrecimiento bacteriano del intestino delgado (SIBO), por sus problemas intestinales.
+
+- **Diagnóstico:** lo hace un médico digestivo, normalmente con un test de aliento de glucosa o lactulosa.
+  - El test tiene falsos positivos y falsos negativos.
+  - Exige una dieta especial el día antes y no haber tomado antibióticos ni probióticos las semanas previas. Hay que preguntar el protocolo al centro.
+- **Tratamiento:** el principal son antibióticos, sobre todo rifaximina, y tratar la causa de fondo. La dieta baja en FODMAP se considera un **complemento** que puede aliviar síntomas, no un tratamiento que elimine el SIBO ([guía ACG 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6884350/); [AGA 2020](https://pubmed.ncbi.nlm.nih.gov/32679220/)).
+- SIBO, SII, celiaquía e intolerancia a la lactosa dan síntomas parecidos. Por eso conviene que lo vea un médico **antes** de pasar meses a dieta, y hacer el análisis de celiaquía mientras todavía se come gluten.
+
 ## Antes de empezar y señales de alarma
 
 - Lo recomendable es hacerla con un **dietista-nutricionista**. Las guías (NICE, BSG, ACG, AGA) la ligan a un tiempo limitado y a supervisión.
