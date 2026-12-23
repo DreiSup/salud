@@ -13,6 +13,7 @@ Desde el 22/12/2026 Ysst prueba una dieta baja en FODMAP. El registro de comidas
 | `investigacion/fases-y-evidencia.md` | Resumen de las 3 fases con protocolo de reintroducción, reglas prácticas y riesgos |
 | `investigacion/raciones-monash.md` | Método de las raciones de la tabla, discrepancias con el PDF y filas dudosas |
 | `investigacion/alimentos-espana.md` | Productos españoles, vocabulario de etiquetas (E-números) y productos certificados |
+| `investigacion/libros.md` | Libros y audiolibros (Audible) para entender digestión, macronutrientes y microbiota |
 | `investigacion/reintroduccion.md` | **Cuándo terminar la eliminación y cómo reintroducir**: criterio recomendado, protocolo, tabla de pruebas para Ysst, calendario, diario de síntomas y análisis de la captura «Re-Challenge Schedule» |
 | `fuentes/captura-re-challenge-schedule.png` | Captura que mandó Ysst (calendario de reintroducción basado en Martin 2015) |
 
