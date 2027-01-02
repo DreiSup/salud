@@ -37,7 +37,7 @@ En estos casos Monash da una ración baja y el PDF los pone en rojo o en otro co
 ## Filas más débiles: confirmar en la app
 
 - **Cifras que no coinciden o sin confirmar:**
-  - Pipas de girasol (6 g o 50 g) y apio (10 g o 51 g).
+  - ~~Pipas de girasol (6 g o 50 g)~~: resuelto el 02/01/2027, vigente 6 g (los 50 g eran el dato antiguo). Apio (10 g o 51 g).
   - Coliflor blanca (posible cambio en mayo de 2025) y mango (8 g o ~40 g).
   - Uva tinta (28 g o 150 g) y maíz dulce en lata.
   - Pesos de avellanas y nueces, lombarda, mozzarella y queso crema.
